@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,follow">
+<title>Post condiviso | Mythrender</title>
+<meta name="description" content="Un post condiviso dalla community di Mythrender, l'app gratuita per D&amp;D 5e.">
+<link rel="canonical" href="https://mythrender.it/social/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<meta name="theme-color" content="#14100b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mythrender">
+<meta property="og:title" content="Post condiviso | Mythrender">
+<meta property="og:description" content="Guarda cosa pubblicano i giocatori su Mythrender, l'app gratuita per D&amp;D 5e.">
+<meta property="og:url" content="https://mythrender.it/social/">
+<meta property="og:image" content="https://mythrender.it/assets/og-image.png">
+<meta property="og:locale" content="it_IT">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14100b;--panel:#1d1710;--line:#3a2d1c;--accent:#e0a83c;--accent2:#c9722d;--text:#f1e7d4;--muted:#b9a480}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Work Sans",system-ui,sans-serif;line-height:1.5}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line)}
+header a.brand{font-family:Cinzel,serif;font-weight:700;color:var(--accent);text-decoration:none;font-size:20px}
+.btn{display:inline-block;background:var(--accent);color:#1a1209;border-radius:10px;padding:10px 16px;text-decoration:none;font-weight:600}
+.btn.ghost{background:none;color:var(--accent);border:1px solid var(--accent)}
+main{max-width:560px;margin:0 auto;padding:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:16px}
+.card .pad{padding:12px 14px}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#000}
+.strip img{flex:none;width:100%;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:center}
+.muted{color:var(--muted);font-size:14px}
+h1{font-family:Cinzel,serif;font-size:22px;margin:0 0 4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.grid a img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.cta{text-align:center;padding:18px 14px}
+.cta h2{font-family:Cinzel,serif;margin:0 0 6px;font-size:20px}
+.av{width:56px;height:56px;border-radius:50%;background:var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);overflow:hidden;flex:none}
+.av img{width:100%;height:100%;object-fit:cover}
+.row{display:flex;gap:12px;align-items:center}
+.stats{display:flex;gap:16px;font-size:14px;margin-top:6px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="../">Mythrender</a><a class="btn ghost" href="../la-mia-app/#download">Scarica l'app</a></header>
+<main id="m"><p class="muted">Carico…</p></main>
+<script>
+(function(){
+  var URL_="https://kvllupuinykufjxgtgsw.supabase.co";
+  var KEY="sb_publishable_X2CpVGgtcBJeMwr74h1jzA_RUamz1hE";
+  var q=new URLSearchParams(location.search), m=document.getElementById("m");
+  function rpc(n,a){return fetch(URL_+"/rest/v1/rpc/"+n,{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify(a)}).then(function(r){if(!r.ok) throw new Error(r.status);return r.json();});}
+  function img(p){return URL_+"/storage/v1/object/public/social/"+p;}
+  function e(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n;}
+  function name(r){return r.nickname?("@"+r.nickname):(r.display_name||"giocatore");}
+  function cta(){var c=e("div","card cta");c.append(e("h2",null,"Entra nella community di Mythrender"),e("p","muted","App gratuita per D&D 5e: schede, dadi, bestiario e un social per giocatori, con chat, file e inviti ai tavoli."));var a=e("a","btn","Scarica l'app");a.href="../la-mia-app/#download";c.append(a);return c;}
+  function avatar(p){var a=e("div","av");if(p.avatar_path){var i=e("img");i.src=img(p.avatar_path);i.alt="";a.append(i);}else a.textContent=((p.nickname||p.display_name||"?")[0]||"?").toUpperCase();return a;}
+  function fail(t){m.textContent="";m.append(e("h1",null,"Contenuto non disponibile"),e("p","muted",t||"Il post non esiste più oppure appartiene a un profilo privato."),cta());}
+  function setTitle(t){document.title=t+" | Mythrender";}
+  var pid=q.get("p"), u=q.get("u");
+  if(pid){
+    rpc("social_public_post",{p_id:pid}).then(function(r){
+      if(!r.length) return fail();
+      var p=r[0]; setTitle(name(p)); m.textContent="";
+      var c=e("div","card"), h=e("div","pad row");h.append(avatar(p),(function(){var d=e("div");var a=e("a",null,name(p));a.href="?u="+encodeURIComponent(p.nickname||"");a.style.cssText="color:var(--text);font-weight:600;text-decoration:none";d.append(a,e("div","muted",new Date(p.created_at).toLocaleDateString("it-IT",{day:"numeric",month:"long",year:"numeric"})));return d;})());
+      c.append(h);
+      var s=e("div","strip");(p.images||[]).forEach(function(x){var i=e("img");i.src=img(x);i.alt="Foto di "+name(p);i.loading="lazy";s.append(i);});c.append(s);
+      var b=e("div","pad");b.append(e("div","muted",(p.like_count||0)+" «mi piace»"));if(p.caption)b.append(e("p",null,p.caption));c.append(b);
+      m.append(c,cta());
+    }).catch(function(){fail("Non riesco a caricare il post in questo momento.");});
+  } else if(u){
+    Promise.all([rpc("social_public_profile",{p_nick:u}),rpc("social_public_author_posts",{p_nick:u})]).then(function(rs){
+      var p=rs[0][0]; if(!p) return fail("Profilo non trovato.");
+      setTitle(name(p)); m.textContent="";
+      var h=e("div","row");h.append(avatar(p),(function(){var d=e("div");d.append(e("h1",null,name(p)),e("div","muted",p.display_name||""));var s=e("div","stats");var a=e("span");a.innerHTML="<b></b> post";a.firstChild.textContent=p.posts;var b=e("span");b.innerHTML="<b></b> follower";b.firstChild.textContent=p.followers;s.append(a,b);d.append(s);return d;})());
+      m.append(h);if(p.bio)m.append(e("p",null,p.bio));
+      if(p.is_private){var l=e("div","card cta");l.append(e("div",null,"🔒"),e("b",null,"Profilo privato"),e("p","muted","Apri l'app per chiedere di seguirlo."));m.append(l);}
+      else{var g=e("div","grid");rs[1].forEach(function(x){if(!x.first_image)return;var a=e("a");a.href="?p="+encodeURIComponent(x.id);var i=e("img");i.src=img(x.first_image);i.alt="";i.loading="lazy";a.append(i);g.append(a);});m.append(g);}
+      m.append(e("div",null,""),cta());
+    }).catch(function(){fail("Non riesco a caricare il profilo in questo momento.");});
+  } else { fail("Apri un link condiviso da Mythrender per vedere un post o un profilo."); }
+})();
+</script>
+</body>
+</html>
