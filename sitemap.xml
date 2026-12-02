@@ -1,33 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://carmineabbagnale.github.io/mythrender-site/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://mythrender.it/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://carmineabbagnale.github.io/mythrender-site/la-mia-app/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <loc>https://mythrender.it/la-mia-app/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://carmineabbagnale.github.io/mythrender-site/faq/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <loc>https://mythrender.it/scheda-personaggio-dnd/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mythrender.it/bestiario-dnd/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mythrender.it/dadi-dnd-online/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mythrender.it/faq/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carmineabbagnale.github.io/mythrender-site/chi-sono/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <loc>https://mythrender.it/chi-sono/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://carmineabbagnale.github.io/mythrender-site/privacy-policy/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <loc>https://mythrender.it/privacy-policy/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://mythrender.it/creare-personaggio-dnd-5e/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mythrender.it/strumenti-master-dnd/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

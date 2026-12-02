@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Mythrender — il tuo tavolo di D&amp;D e Pathfinder, sempre con te</title>
-<meta name="description" content="Mythrender è l'app companion gratuita per D&amp;D 5ª edizione e Pathfinder 2ª edizione: personaggi, dadi, campagne, bestiario e compendio delle regole, su Windows, macOS e dal browser.">
-<link rel="canonical" href="https://carmineabbagnale.github.io/mythrender-site/">
+<title>Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio</title>
+<meta name="description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 960 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
+<link rel="canonical" href="https://mythrender.it/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="assets/favicon-16x16.png" type="image/png" sizes="16x16">
@@ -14,17 +14,17 @@
 <meta name="theme-color" content="#070504">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mythrender">
-<meta property="og:title" content="Mythrender — il tuo tavolo di D&amp;D e Pathfinder, sempre con te">
-<meta property="og:description" content="Mythrender è l'app companion gratuita per D&amp;D 5ª edizione e Pathfinder 2ª edizione: personaggi, dadi, campagne, bestiario e compendio delle regole, su Windows, macOS e dal browser.">
-<meta property="og:url" content="https://carmineabbagnale.github.io/mythrender-site/">
-<meta property="og:image" content="https://carmineabbagnale.github.io/mythrender-site/assets/og-image.png">
+<meta property="og:title" content="Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio">
+<meta property="og:description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 960 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
+<meta property="og:url" content="https://mythrender.it/">
+<meta property="og:image" content="https://mythrender.it/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mythrender — il tuo tavolo di D&amp;D e Pathfinder, sempre con te">
-<meta name="twitter:description" content="Mythrender è l'app companion gratuita per D&amp;D 5ª edizione e Pathfinder 2ª edizione: personaggi, dadi, campagne, bestiario e compendio delle regole, su Windows, macOS e dal browser.">
-<meta name="twitter:image" content="https://carmineabbagnale.github.io/mythrender-site/assets/og-image.png">
+<meta name="twitter:title" content="Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio">
+<meta name="twitter:description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 960 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
+<meta name="twitter:image" content="https://mythrender.it/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -32,21 +32,54 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Mythrender",
-  "applicationCategory": "GameApplication",
-  "operatingSystem": "Windows, macOS, Web",
-  "url": "https://carmineabbagnale.github.io/mythrender-site/",
-  "description": "Mythrender è l'app companion gratuita per D&D 5ª edizione e Pathfinder 2ª edizione: personaggi, dadi, campagne, bestiario e compendio delle regole, su Windows, macOS e dal browser.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Carmine"
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mythrender.it/#website",
+      "url": "https://mythrender.it/",
+      "name": "Mythrender",
+      "inLanguage": "it-IT",
+      "publisher": {"@id": "https://mythrender.it/#autore"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mythrender.it/#autore",
+      "name": "Carmine",
+      "url": "https://mythrender.it/chi-sono/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mythrender.it/#app",
+      "name": "Mythrender",
+      "alternateName": "RollOne",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Companion per giochi di ruolo",
+      "operatingSystem": "Windows, macOS, Android, iOS (dal browser)",
+      "softwareVersion": "1.110.1",
+      "inLanguage": "it-IT",
+      "isAccessibleForFree": true,
+      "url": "https://mythrender.it/",
+      "downloadUrl": "https://mythrender.it/la-mia-app/#download",
+      "image": "https://mythrender.it/assets/og-image.png",
+      "screenshot": [
+        "https://mythrender.it/assets/screens/app-scheda.webp",
+        "https://mythrender.it/assets/screens/app-bestiario.webp",
+        "https://mythrender.it/assets/screens/app-ricerca.webp"
+      ],
+      "description": "App gratuita in italiano per D&D 5e: scheda personaggio che si calcola da sola, bestiario con 960 mostri, 419 incantesimi, 449 tesori, dadi, ricerca globale, campagne e Dungeon della Discesa. Senza pubblicità.",
+      "featureList": [
+        "Scheda personaggio D&D 5e con calcolo automatico di modificatori, CA e bonus",
+        "Bestiario con 960 mostri filtrabili per tipo, taglia e grado di sfida",
+        "Compendio con 419 incantesimi, 270 talenti e 449 tesori",
+        "Ricerca globale con Ctrl+K",
+        "Dadi con risultato coerente con l'animazione",
+        "Campagne multiplayer con mappa e segnalini condivisi",
+        "Funziona offline, senza account"
+      ],
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+      "author": {"@id": "https://mythrender.it/#autore"}
+    }
+  ]
 }
 </script>
 </head>
@@ -79,7 +112,7 @@
 <section class="alt" style="padding:14px 0">
   <div class="wrap" style="text-align:center">
     <p class="section-sub" style="margin:0">
-      <strong>Mythrender</strong> è il nuovo nome di RollOne: stesso progetto, stessi progressi, nessuna reinstallazione necessaria — <a href="chi-sono/#nome">perché abbiamo cambiato nome</a>.
+      <strong>Mythrender</strong> è il nuovo nome di RollOne: stesso progetto, stessi progressi, nessuna reinstallazione necessaria: <a href="chi-sono/#nome">perché abbiamo cambiato nome</a>.
     </p>
   </div>
 </section>
@@ -88,8 +121,8 @@
   <div class="wrap">
     <div>
       <span class="eyebrow">Gratuita · Senza pubblicità</span>
-      <h1>Il tuo tavolo di D&amp;D e Pathfinder, sempre con te</h1>
-      <p class="lead">Crea personaggi, lancia i dadi, gestisci le campagne e consulta bestiario e compendio, per D&amp;D 5ª edizione e per Pathfinder 2ª edizione. Tutto in un'unica app, per Windows, macOS, e da telefono e tablet direttamente dal browser.</p>
+      <h1>Il tuo tavolo di D&amp;D 5e, sempre con te</h1>
+      <p class="lead">Crea il personaggio, lancia i dadi, gestisci le campagne e cerca in un attimo tra 960 mostri e 419 incantesimi. Tutto in italiano, in un'unica app gratuita per Windows, macOS e, dal browser, per telefono e tablet.</p>
       <div class="actions">
         <a class="btn btn-primary" href="la-mia-app/#download">Scarica Mythrender</a>
         <a class="btn btn-ghost" href="la-mia-app/">Scopri la mia app</a>
@@ -110,9 +143,9 @@
   <div class="wrap">
     <div class="stats-row">
       <div class="stat"><span class="num">960</span><span class="lbl">mostri nel bestiario D&amp;D</span></div>
-      <div class="stat"><span class="num">173</span><span class="lbl">creature nel bestiario Pathfinder</span></div>
+      <div class="stat"><span class="num">449</span><span class="lbl">tesori e oggetti magici</span></div>
       <div class="stat"><span class="num">419</span><span class="lbl">incantesimi D&amp;D nel compendio</span></div>
-      <div class="stat"><span class="num">20+</span><span class="lbl">classi homebrew</span></div>
+      <div class="stat"><span class="num">37</span><span class="lbl">classi, ufficiali e homebrew</span></div>
       <div class="stat"><span class="num">0 €</span><span class="lbl">per sempre, senza pubblicità</span></div>
     </div>
   </div>
@@ -123,6 +156,11 @@
     <h2 class="section-title">Novità</h2>
     <p class="section-sub">Mythrender si aggiorna da sola: ecco le ultime novità, dalla più recente.</p>
     <div class="news-list">
+      <div class="news-item">
+        <span class="badge">v1.110</span>
+        <h3>Ricerca globale, salvataggio sicuro e mini gioco adattivo</h3>
+        <p>Premi Ctrl+K (su telefono: «Altro» e poi «Cerca») e trovi mostri, incantesimi, tesori, talenti e classi senza cambiare schermata. Compare «Salvato ✓» a ogni salvataggio, e prima di ogni eliminazione l'app conserva una copia dei tuoi dati, ripristinabile dalle Impostazioni. Il bestiario carica a blocchi, quindi resta fluido anche su telefoni modesti. Il Dungeon della Discesa ora si adatta alla finestra, anche a tutto schermo.</p>
+      </div>
       <div class="news-item">
         <span class="badge">v1.103.0</span>
         <h3>Il trofeo Campione dei Campioni</h3>
@@ -146,7 +184,7 @@
       <div class="news-item">
         <span class="badge">v1.64.0</span>
         <h3>Nuova identità visiva, ispirata a Diablo IV</h3>
-        <p>Nero profondo, bagliore rosso sangue, bronzo e osso al posto dell'oro caldo: l'intera app, su D&amp;D e Pathfinder, ha una veste grafica più cupa e drammatica.</p>
+        <p>Nero profondo, bagliore rosso sangue, bronzo e osso al posto dell'oro caldo: l'intera app ha una veste grafica più cupa e drammatica.</p>
       </div>
       <div class="news-item">
         <span class="badge">v1.63.0</span>
@@ -166,7 +204,7 @@
       <div>
         <span class="badge">Scheda personaggio</span>
         <h3>Tutto il personaggio, sempre a portata di tocco</h3>
-        <p>Caratteristiche, tiri salvezza, competenze, privilegi guadagnati livello per livello: la scheda si aggiorna da sola quando sali di livello, senza calcoli a mano.</p>
+        <p>Caratteristiche, tiri salvezza, competenze, privilegi guadagnati livello per livello: la scheda si aggiorna da sola quando sali di livello, senza calcoli a mano. <a href="scheda-personaggio-dnd/">Come funziona la scheda →</a></p>
         <p>Esporta la scheda in PDF quando vuoi stamparla o condividerla fuori dall'app.</p>
         <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e crea la tua scheda →</a></p>
       </div>
@@ -193,13 +231,26 @@
       <div>
         <span class="badge">Bestiario</span>
         <h3>960 mostri, filtrati come li cerchi davvero</h3>
-        <p>Per tipo, taglia, grado di sfida o origine: mostri ufficiali e creazioni homebrew fianco a fianco, ognuno segnalato per quello che è.</p>
+        <p>Per tipo, taglia, grado di sfida o origine: mostri ufficiali e creazioni homebrew fianco a fianco, ognuno segnalato per quello che è. Ogni scheda ha la sua illustrazione. <a href="bestiario-dnd/">Scopri il bestiario →</a></p>
         <p>Puoi anche crearne di nuovi nella Forgia, per una campagna che ha bisogno di un mostro che non esiste ancora.</p>
         <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e sfoglia i 960 mostri →</a></p>
       </div>
       <div class="shot-col shot-frame">
         <div class="bar"><span></span><span></span><span></span></div>
         <img src="assets/screens/app-bestiario.webp" alt="Bestiario di Mythrender con 960 mostri filtrabili per tipo, taglia e grado di sfida" width="1600" height="970" loading="lazy">
+      </div>
+    </div>
+
+    <div class="feature-row reverse new">
+      <div>
+        <span class="badge">Novità v1.110</span>
+        <h3>Cerca in tutta l'app con Ctrl+K</h3>
+        <p>Scrivi «drago» e vedi insieme mostri, incantesimi e talenti. Ignora gli accenti, si usa con le frecce e Invio, e apre subito la scheda giusta. Su telefono la trovi in «Altro».</p>
+        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e provala →</a></p>
+      </div>
+      <div class="shot-col shot-frame">
+        <div class="bar"><span></span><span></span><span></span></div>
+        <img src="assets/screens/app-ricerca.webp" alt="Ricerca globale di Mythrender: cercando «drago» compaiono incantesimi e mostri con tipo, taglia e grado di sfida" width="1280" height="760" loading="lazy">
       </div>
     </div>
 
@@ -220,32 +271,6 @@
       <div class="shot-col shot-frame">
         <div class="bar"><span></span><span></span><span></span></div>
         <img src="assets/screens/app-compendio.webp" alt="Compendio delle regole di Mythrender con incantesimi filtrabili per livello, scuola e classe" width="1600" height="1000" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row reverse">
-      <div>
-        <span class="badge">Pathfinder 2ª edizione</span>
-        <h3>Anche Pathfinder, con parità di funzionalità</h3>
-        <p>Scheda personaggio con caratteristiche, tiri salvezza e statistiche calcolate automaticamente da popolo, classe e livello: la stessa cura riservata a D&amp;D, per chi gioca a Pathfinder 2e (Remaster).</p>
-        <p>Schermo del Dungeon Master, Forgia, Esplora Dungeon e Tavolo funzionano allo stesso modo su entrambi i sistemi.</p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/pf-scheda.webp" alt="Scheda personaggio Pathfinder di Mythrender con caratteristiche e statistiche calcolate automaticamente" width="1600" height="1000" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div>
-        <span class="badge">Bestiario Pathfinder</span>
-        <h3>173 creature, filtrabili per livello e tratto</h3>
-        <p>Il bestiario Pathfinder cresce release dopo release, verificato su Archives of Nethys: cerca per nome, filtra per livello minimo e massimo o per tratto.</p>
-        <p>Come nel bestiario D&amp;D, puoi creare nuove creature homebrew nella Forgia.</p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/pf-bestiario.webp" alt="Bestiario Pathfinder di Mythrender con 173 creature filtrabili per livello e tratto" width="1600" height="1000" loading="lazy">
       </div>
     </div>
 
@@ -275,6 +300,18 @@
         <div class="bar"><span></span><span></span><span></span></div>
         <img src="assets/screens/app-trofei.webp" alt="Scheda Trofei del Compendio in Mythrender con il trofeo Campione dei Campioni sbloccato" width="1600" height="1000" loading="lazy">
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="guide">
+  <div class="wrap">
+    <h2 class="section-title">Guide per giocare meglio</h2>
+    <p class="section-sub">Tre approfondimenti sulle parti dell'app che i giocatori usano di più.</p>
+    <div class="news-list">
+      <div class="news-item"><h3><a href="scheda-personaggio-dnd/">Scheda personaggio D&amp;D 5e online e gratis</a></h3><p>Cosa calcola da sola, come sale di livello e come si esporta in PDF.</p></div>
+      <div class="news-item"><h3><a href="bestiario-dnd/">Bestiario D&amp;D in italiano: 960 mostri</a></h3><p>Filtri per tipo, taglia e grado di sfida, e come crearne di nuovi.</p></div>
+      <div class="news-item"><h3><a href="dadi-dnd-online/">Dadi D&amp;D online: tiri, vantaggio e svantaggio</a></h3><p>Il lanciatore di dadi dell'app e perché il risultato mostrato è sempre quello vero.</p></div>
     </div>
   </div>
 </section>
@@ -333,7 +370,7 @@
 </main>
 
 <footer class="site">
-  <div class="wrap">© 2026 Mythrender · <a href="privacy-policy/">Privacy Policy</a></div>
+  <div class="wrap">© 2026 Mythrender · <a href="scheda-personaggio-dnd/">Scheda D&amp;D</a> · <a href="bestiario-dnd/">Bestiario</a> · <a href="dadi-dnd-online/">Dadi</a> · <a href="privacy-policy/">Privacy Policy</a></div>
 </footer>
 
 <script src="assets/faq.js"></script>

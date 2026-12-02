@@ -1,0 +1,27 @@
+# Mythrender
+
+> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 960 mostri, compendio con 419 incantesimi, 270 talenti e 449 tesori, lanciatore di dadi, ricerca globale, campagne multiplayer e un mini gioco di dungeon. Funziona offline e non richiede un account.
+
+Autore: Carmine, progetto indipendente. Contatto: twitabomb@gmail.com. Le regole si basano sulle SRD di D&D pubblicate da Wizards of the Coast con licenza Creative Commons; il materiale homebrew è sempre segnalato come tale.
+
+## Piattaforme
+- Windows e macOS (app scaricabile)
+- Android e iOS dal browser (web app installabile)
+- Costo: 0 euro, nessuna pubblicità, nessun acquisto in-app
+- Stato: Pathfinder 2e in lavorazione, per ora disponibile solo D&D 5e
+
+## Pagine principali
+- [Home](https://mythrender.it/): panoramica, novità e funzioni
+- [Scarica l'app](https://mythrender.it/la-mia-app/): download e istruzioni di installazione
+- [Scheda personaggio D&D 5e](https://mythrender.it/scheda-personaggio-dnd/): cosa calcola la scheda, creazione guidata, PDF
+- [Bestiario D&D](https://mythrender.it/bestiario-dnd/): 960 mostri, filtri, scontri, creazione di mostri
+- [Dadi D&D online](https://mythrender.it/dadi-dnd-online/): dadi, vantaggio e svantaggio
+- [Creare un personaggio D&D 5e](https://mythrender.it/creare-personaggio-dnd-5e/): i cinque passi della creazione guidata
+- [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, mappa condivisa, mostri e tesori
+- [Domande frequenti](https://mythrender.it/faq/): gratuità, account, offline, dati, aggiornamenti
+- [Chi sono](https://mythrender.it/chi-sono/): chi ha creato l'app
+- [Privacy Policy](https://mythrender.it/privacy-policy/)
+
+## Numeri verificati (versione 1.110.1, dicembre 2026)
+- 960 mostri nel bestiario (400 SRD, 560 homebrew), tutti illustrati
+- 419 incantesimi, 270 talenti, 449 tesori, 37 classi, 60 specie
