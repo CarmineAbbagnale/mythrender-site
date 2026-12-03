@@ -11,11 +11,20 @@
     return n.toLocaleString("it-IT");
   }
 
+  // Soglie minime: un numero ancora basso non aiuta chi arriva sul sito, quindi ogni contatore
+  // compare solo dopo aver superato la soglia. I valori mostrati restano sempre quelli reali.
+  var MIN_VISITS = 500;
+  var MIN_DOWNLOADS = 50;
+
   function paint(visits, downloads) {
     var vEl = document.getElementById("stat-visits");
     var dEl = document.getElementById("stat-downloads");
-    if (vEl) vEl.textContent = fmt(visits);
-    if (dEl) dEl.textContent = fmt(downloads);
+    var showV = typeof visits === "number" && visits >= MIN_VISITS;
+    var showD = typeof downloads === "number" && downloads >= MIN_DOWNLOADS;
+    if (vEl) { vEl.textContent = fmt(visits); if (vEl.parentNode) vEl.parentNode.style.display = showV ? "" : "none"; }
+    if (dEl) { dEl.textContent = fmt(downloads); if (dEl.parentNode) dEl.parentNode.style.display = showD ? "" : "none"; }
+    var strip = document.querySelector(".stats-strip");
+    if (strip) strip.style.display = (showV || showD) ? "" : "none";
   }
 
   function rest(path, opts) {
