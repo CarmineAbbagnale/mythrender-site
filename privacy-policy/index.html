@@ -29,13 +29,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/nav.js"></script>
 </head>
 <body>
 
 <header class="site">
   <div class="nav-row">
     <a class="brand" href="../">
-      <img class="d20" src="../assets/d20.svg?v=2" alt="">
+      <img class="d20" src="../assets/d20.svg?v=2" alt="" width="34" height="34">
       Mythrender
     </a>
     <nav class="primary" aria-label="Principale">
@@ -43,6 +44,7 @@
       <a href="../chi-sono/">Chi sono</a>
       <a href="../la-mia-app/">La mia App</a>
       <a href="../social/">Social</a>
+      <a href="../#guide">Guide</a>
       <a href="../faq/">FAQ</a>
     </nav>
   </div>
@@ -60,7 +62,7 @@
     <h1>Informativa sulla privacy</h1>
   </div>
   <div class="prose">
-    <p class="updated">Ultimo aggiornamento: 9 dicembre 2026</p>
+    <p class="updated">Ultimo aggiornamento: 14 dicembre 2026</p>
 
     <p>Questa informativa spiega quali dati Mythrender raccoglie, come li usa e come puoi richiederne la cancellazione. Mythrender è un'app personale per la gestione di personaggi e campagne di Dungeons &amp; Dragons 5ª edizione e Pathfinder 2ª edizione, disponibile per Windows, macOS e Android, e utilizzabile anche da telefono e tablet direttamente dal browser.</p>
 
@@ -72,11 +74,14 @@
 
     <h2>Dati raccolti</h2>
     <ul>
-      <li><strong>Sempre:</strong> personaggi, schede, lanci di dado, impostazioni dell'app — restano solo sul tuo dispositivo.</li>
+      <li><strong>Sempre:</strong> personaggi, schede, lanci di dado, impostazioni dell'app: restano solo sul tuo dispositivo.</li>
       <li><strong>Sempre:</strong> copia del contenuto dell'app per verificare gli aggiornamenti, in cache locale.</li>
       <li><strong>Solo se crei un account:</strong> indirizzo email e password gestita in modo sicuro, mai visibile in chiaro; personaggi, campagne, mappe di battaglia, segnalini, note del DM condivise con gli altri partecipanti; identificativo del dispositivo/sessione.</li>
     </ul>
     <p>Tutti questi dati dell'account sono salvati sul database del fornitore di infrastruttura Supabase e, come copia di riserva, su Appwrite (regione di Francoforte, Unione Europea). Mythrender non contiene pubblicità, non usa tracciamento pubblicitario o analytics, e non vende né cede dati a terzi.</p>
+
+    <h2>Statistiche del sito</h2>
+    <p>Il sito conta in forma aggregata le visite (una per sessione del browser) e i clic sui pulsanti di download dell'app. Ogni conteggio è l'aumento di un numero in un contatore ospitato da Supabase: non usiamo cookie, non salviamo identificativi, profili o indirizzi IP nel contatore e non lo colleghiamo ad alcun account. Per ricordare di aver già contato la visita, il browser conserva un semplice segno nella memoria di sessione, che sparisce alla chiusura della scheda. Come per ogni richiesta web, il fornitore del servizio può trattare dati tecnici di connessione per il funzionamento e la sicurezza, secondo le proprie condizioni. Usiamo questi numeri solo per capire quanto viene usato il sito e l'app.</p>
 
     <h2>Perché raccogliamo questi dati</h2>
     <p>Far funzionare l'app; far funzionare gli aggiornamenti; sicurezza dell'account.</p>
@@ -99,7 +104,7 @@
 </main>
 
 <footer class="site">
-  <div class="wrap">© 2026 Mythrender · <a href="../privacy-policy/">Privacy Policy</a></div>
+  <div class="wrap"><span class="copy">© 2026 Mythrender</span><a href="../scheda-personaggio-dnd/">Scheda D&amp;D</a><a href="../creare-personaggio-dnd-5e/">Creare personaggio</a><a href="../bestiario-dnd/">Bestiario</a><a href="../dadi-dnd-online/">Dadi</a><a href="../strumenti-master-dnd/">Strumenti per il Master</a><a href="../social/">Social</a><a href="../faq/">FAQ</a><a href="../privacy-policy/">Privacy Policy</a></div>
 </footer>
 
 <script src="../assets/stats.js"></script>
