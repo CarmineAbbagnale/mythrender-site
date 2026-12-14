@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/nav.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +56,7 @@
       "applicationCategory": "GameApplication",
       "applicationSubCategory": "Companion per giochi di ruolo",
       "operatingSystem": "Windows, macOS, Android, iOS (dal browser)",
-      "softwareVersion": "1.140.2",
+      "softwareVersion": "1.141.0",
       "inLanguage": "it-IT",
       "isAccessibleForFree": true,
       "url": "https://mythrender.it/",
@@ -88,7 +89,7 @@
 <header class="site">
   <div class="nav-row">
     <a class="brand" href="./">
-      <img class="d20" src="assets/d20.svg?v=2" alt="">
+      <img class="d20" src="assets/d20.svg?v=2" alt="" width="34" height="34">
       Mythrender
     </a>
     <nav class="primary" aria-label="Principale">
@@ -96,6 +97,7 @@
       <a href="chi-sono/">Chi sono</a>
       <a href="la-mia-app/">La mia App</a>
       <a href="social/">Social</a>
+      <a href="#guide">Guide</a>
       <a href="faq/">FAQ</a>
     </nav>
   </div>
@@ -132,7 +134,7 @@
     </div>
     <div class="shot-frame floating">
       <div class="bar"><span></span><span></span><span></span></div>
-      <img src="assets/screens/app-companion.webp" alt="RPG Companion di Mythrender: scheda del personaggio, lanciatore di dadi e risorse in combattimento in un'unica schermata" width="1600" height="698" loading="eager">
+      <img src="assets/screens/app-companion.webp" alt="RPG Companion di Mythrender: scheda del personaggio, lanciatore di dadi e risorse in combattimento in un'unica schermata" width="1600" height="698" loading="eager" fetchpriority="high">
       <a class="shot-badge" href="la-mia-app/#download">
         <span class="ico">⬇</span> Gratis, senza pubblicità
       </a>
@@ -157,6 +159,11 @@
     <h2 class="section-title">Novità</h2>
     <p class="section-sub">Mythrender si aggiorna da sola: ecco le ultime novità, dalla più recente.</p>
     <div class="news-list">
+      <div class="news-item">
+        <span class="badge">v1.141</span>
+        <h3>Usi di classe, slot incantesimo e riposi</h3>
+        <p>La scheda ora conta da sola gli usi di classe (Ira, Recuperare energie, Incanalare divinità, Punti concentrazione e altri) e li ripristina con i riposi. Gli slot incantesimo diventano caselle da toccare, anche per il Patto del warlock, e puoi lanciare un incantesimo dalla scheda con avviso se perdi la Concentrazione. Riposo lungo allineato alle regole 2024, Dadi Vita corretti per il multiclasse, tasto «Annulla riposo» e filtri più ricchi nella lista degli incantesimi.</p>
+      </div>
       <div class="news-item">
         <span class="badge">v1.140</span>
         <h3>Personaggi fino al livello 20, regole nello scontro e app web offline</h3>
@@ -364,11 +371,13 @@
 <section class="alt" id="guide">
   <div class="wrap">
     <h2 class="section-title">Guide per giocare meglio</h2>
-    <p class="section-sub">Tre approfondimenti sulle parti dell'app che i giocatori usano di più.</p>
+    <p class="section-sub">Cinque approfondimenti sulle parti dell'app che si usano di più, dalla creazione del personaggio al tavolo del Master.</p>
     <div class="news-list">
       <div class="news-item"><h3><a href="scheda-personaggio-dnd/">Scheda personaggio D&amp;D 5e online e gratis</a></h3><p>Cosa calcola da sola, come sale di livello e come si esporta in PDF.</p></div>
       <div class="news-item"><h3><a href="bestiario-dnd/">Bestiario D&amp;D in italiano: 960 mostri</a></h3><p>Filtri per tipo, taglia e grado di sfida, e come crearne di nuovi.</p></div>
+      <div class="news-item"><h3><a href="creare-personaggio-dnd-5e/">Come creare un personaggio D&amp;D 5e passo dopo passo</a></h3><p>Specie, classe, caratteristiche, background e ruolo con la creazione guidata.</p></div>
       <div class="news-item"><h3><a href="dadi-dnd-online/">Dadi D&amp;D online: tiri, vantaggio e svantaggio</a></h3><p>Il lanciatore di dadi dell'app e perché il risultato mostrato è sempre quello vero.</p></div>
+      <div class="news-item"><h3><a href="strumenti-master-dnd/">Strumenti per il Dungeon Master di D&amp;D 5e</a></h3><p>Tracciatore di scontri, mappa e segnalini condivisi, campagne e dungeon.</p></div>
     </div>
   </div>
 </section>
@@ -427,7 +436,7 @@
 </main>
 
 <footer class="site">
-  <div class="wrap">© 2026 Mythrender · <a href="scheda-personaggio-dnd/">Scheda D&amp;D</a> · <a href="bestiario-dnd/">Bestiario</a> · <a href="dadi-dnd-online/">Dadi</a> · <a href="social/">Social</a> · <a href="privacy-policy/">Privacy Policy</a></div>
+  <div class="wrap"><span class="copy">© 2026 Mythrender</span><a href="scheda-personaggio-dnd/">Scheda D&amp;D</a><a href="creare-personaggio-dnd-5e/">Creare personaggio</a><a href="bestiario-dnd/">Bestiario</a><a href="dadi-dnd-online/">Dadi</a><a href="strumenti-master-dnd/">Strumenti per il Master</a><a href="social/">Social</a><a href="faq/">FAQ</a><a href="privacy-policy/">Privacy Policy</a></div>
 </footer>
 
 <script src="assets/faq.js"></script>
