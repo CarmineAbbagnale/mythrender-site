@@ -24,13 +24,14 @@
     if (vEl) { vEl.textContent = fmt(visits); if (vEl.parentNode) vEl.parentNode.style.display = showV ? "" : "none"; }
     if (dEl) { dEl.textContent = fmt(downloads); if (dEl.parentNode) dEl.parentNode.style.display = showD ? "" : "none"; }
     var strip = document.querySelector(".stats-strip");
-    if (strip) strip.style.display = (showV || showD) ? "" : "none";
+    if (strip) strip.classList.toggle("on", showV || showD);
   }
 
   function rest(path, opts) {
     opts = opts || {};
     return fetch(SUPABASE_URL + path, {
       method: opts.method || "GET",
+      keepalive: opts.method === "POST",
       headers: Object.assign({
         "apikey": SUPABASE_KEY,
         "Authorization": "Bearer " + SUPABASE_KEY,
@@ -76,6 +77,17 @@
   window.FumbleStats = {
     recordDownload: function () { bump("downloads"); }
   };
+
+  // Conta il download quando si tocca un pulsante di scarico (installer dalla funzione Supabase o APK).
+  // Prima nessuna pagina chiamava recordDownload(), quindi il contatore restava fermo.
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a) return;
+    var h = a.getAttribute("href") || "";
+    if (h.indexOf("/functions/v1/download-desktop") !== -1 || /\.apk($|\?)/i.test(h)) {
+      window.FumbleStats.recordDownload();
+    }
+  });
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", countVisitOnce);
