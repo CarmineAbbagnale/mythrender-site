@@ -32,12 +32,12 @@
 <script src="assets/nav.js"></script>
 <style>
 :root{--ink:#080706;--gold:#E0A83C;--ivory:#EAE2D3}
-.mhero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#080706 url("assets/screens/app-tavolo-25d.webp") center/cover no-repeat}
-.mhero-video{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;opacity:1;filter:brightness(.82) saturate(1.1) contrast(1.05)}
-.mhero-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,7,6,.88) 0%,rgba(8,7,6,.55) 38%,rgba(8,7,6,.08) 75%,rgba(8,7,6,0) 100%),linear-gradient(0deg,#080706 0%,transparent 35%,rgba(8,7,6,.25) 100%)}
-.mhero-content{width:min(1180px,100%);margin:0 auto;padding:90px 7vw 100px;color:var(--ivory)}
+.mhero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:radial-gradient(90% 70% at 80% 40%,rgba(224,168,60,.16),transparent 62%),radial-gradient(70% 60% at 10% 100%,rgba(150,40,30,.14),transparent 60%),#080706}
+.mhero-shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(224,168,60,.45);box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 70px rgba(224,168,60,.18);aspect-ratio:16/9;background:#000}.mhero-video{width:100%;height:100%;object-fit:cover;display:block}.mhero-inner{width:min(1280px,100%);margin:0 auto;padding:0 5vw;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.mhero-overlay{display:none}
+.mhero-content{padding:90px 0 100px;color:var(--ivory)}
 .mhero-eyebrow{display:block;color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin-bottom:26px}
-.mhero h1{font-family:"Cinzel",serif;font-size:clamp(2.6rem,5.2vw,4.8rem);line-height:1.1;font-weight:700;max-width:1000px;margin:0;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.mhero h1{font-family:"Cinzel",serif;font-size:clamp(2.2rem,3.5vw,3.5rem);line-height:1.1;font-weight:700;max-width:1000px;margin:0;text-shadow:0 4px 40px rgba(0,0,0,.6)}
 .mhero h1 span{color:var(--gold)}
 .mhero-desc{max-width:600px;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.75;color:#e3d9c4;margin:26px 0 34px}
 .mhero-actions{display:flex;flex-wrap:wrap;gap:14px}
@@ -70,7 +70,7 @@
 .reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.pillar-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
- .mhero-video{display:none}
+ .mhero-shot{display:none}.mhero-inner{grid-template-columns:1fr;padding:0}
  .mhero{background:radial-gradient(120% 70% at 50% 0,rgba(224,168,60,.22),transparent 60%),#080706}
  .mhero-overlay{background:linear-gradient(0deg,rgba(8,7,6,.97) 0%,rgba(8,7,6,.7) 58%,rgba(8,7,6,.3) 100%)}
  .mhero-content{padding:100px 24px 100px}
@@ -78,7 +78,7 @@
  .mhero-meta{line-height:2}
  .pillar-grid{grid-template-columns:1fr}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.mhero-video{display:none!important}.reveal{opacity:1!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.mhero-shot{display:none!important}.reveal{opacity:1!important;transform:none!important}}
 </style>
 
 <script type="application/ld+json">
@@ -163,8 +163,8 @@
 <main id="main-content">
 
 <section class="mhero" id="home">
-  <video class="mhero-video" id="mheroVideo" muted loop playsinline preload="none" poster="assets/screens/app-tavolo-25d.webp" aria-hidden="true" tabindex="-1"></video>
   <div class="mhero-overlay"></div>
+  <div class="mhero-inner">
   <div class="mhero-content">
     <span class="mhero-eyebrow">Il compagno digitale per D&amp;D 5e</span>
     <h1>La tua avventura.<br><span>Il tuo mondo.</span></h1>
@@ -175,6 +175,8 @@
       <a class="mbtn mbtn-ghost" href="la-mia-app/#download">Scarica per PC e Mac</a>
     </div>
     <div class="mhero-meta">Gratuita <i>✦</i> Telefono, tablet e computer <i>✦</i> Funziona offline</div>
+  </div>
+  <div class="mhero-shot"><video class="mhero-video" id="mheroVideo" muted loop playsinline preload="none" poster="assets/screens/app-tavolo-25d.webp" aria-hidden="true" tabindex="-1"></video></div>
   </div>
   <a class="mhero-scroll" href="#cosa" aria-label="Scorri">Scopri Mythrender<span>↓</span></a>
 </section>
