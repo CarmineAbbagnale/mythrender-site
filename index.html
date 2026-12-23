@@ -58,7 +58,7 @@
 .pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px;text-align:left}
 .pillar{background:linear-gradient(180deg,rgba(224,168,60,.08),rgba(255,255,255,.015));border:1px solid rgba(224,168,60,.28);border-radius:14px;padding:26px 22px}
 .pillar h3{font-family:"Cinzel",serif;color:var(--gold);margin:0 0 10px;font-size:1.2rem}
-.pillar p{color:#cbbfa9;line-height:1.65;font-size:.95rem}
+.pillar p{color:#d6cbb6;line-height:1.65;font-size:.95rem}
 .pillar a{color:var(--gold);font-weight:600;text-decoration:none}
 .pillar a:hover{text-decoration:underline}
 .pillar-note{margin-top:22px;font-size:.8rem;color:#8d8372}
@@ -71,7 +71,7 @@
 @media(max-width:900px){.pillar-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
  .mhero-video{display:none}
- .mhero{background-position:60% center}
+ .mhero{background:radial-gradient(120% 70% at 50% 0,rgba(224,168,60,.22),transparent 60%),#080706}
  .mhero-overlay{background:linear-gradient(0deg,rgba(8,7,6,.97) 0%,rgba(8,7,6,.7) 58%,rgba(8,7,6,.3) 100%)}
  .mhero-content{padding:100px 24px 100px}
  .mhero-actions{flex-direction:column}.mbtn{width:100%}
@@ -103,7 +103,6 @@
       "@type": "SoftwareApplication",
       "@id": "https://mythrender.it/#app",
       "name": "Mythrender",
-      "alternateName": "RollOne",
       "applicationCategory": "GameApplication",
       "applicationSubCategory": "Companion per giochi di ruolo",
       "operatingSystem": "Windows, macOS, Android, iOS (dal browser)",
@@ -162,14 +161,6 @@
 </div>
 
 <main id="main-content">
-
-<section class="alt" style="padding:14px 0">
-  <div class="wrap" style="text-align:center">
-    <p class="section-sub" style="margin:0">
-      <strong>Mythrender</strong> è il nuovo nome di RollOne: stesso progetto, stessi progressi, nessuna reinstallazione necessaria: <a href="chi-sono/#nome">perché abbiamo cambiato nome</a>.
-    </p>
-  </div>
-</section>
 
 <section class="mhero" id="home">
   <video class="mhero-video" id="mheroVideo" muted loop playsinline preload="none" poster="assets/screens/app-tavolo-25d.webp" aria-hidden="true" tabindex="-1"></video>
