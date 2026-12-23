@@ -1,37 +1,14 @@
 <!doctype html>
-<html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="index,follow" id="robots-meta">
-<title>Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D</title>
-<meta name="description" content="Il Social di Mythrender è gratuito: pubblica le foto delle tue partite di D&amp;D, scrivi in chat con file fino a 25 MB, invita gli amici alla campagna e trova un tavolo con «Cerco giocatori».">
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D</title><meta name="description" content="Il Social di Mythrender è gratuito: pubblica le foto delle tue partite di D&amp;D, scrivi in chat con file fino a 25 MB, invita gli amici alla campagna e trova un tavolo con «Cerco giocatori».">
 <link rel="canonical" href="https://mythrender.it/social/">
-<link rel="icon" href="../favicon.ico" sizes="any">
-<link rel="icon" href="../assets/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="../assets/favicon-16x16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<meta name="theme-color" content="#070504">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mythrender">
-<meta property="og:title" content="Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D">
-<meta property="og:description" content="Foto delle partite, chat con file, inviti ai tavoli e annunci «Cerco giocatori». Gratis, dentro l'app Mythrender.">
-<meta property="og:url" content="https://mythrender.it/social/">
-<meta property="og:image" content="https://mythrender.it/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="it_IT">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D">
-<meta name="twitter:description" content="Foto delle partite, chat con file, inviti ai tavoli e annunci «Cerco giocatori». Gratis, dentro l'app Mythrender.">
-<meta name="twitter:image" content="https://mythrender.it/assets/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
-<script src="../assets/nav.js"></script>
-<script type="application/ld+json">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" href="../assets/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="robots" content="index,follow" id="robots-meta"><meta name="theme-color" content="#090A0D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Mythrender"><meta property="og:title" content="Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D"><meta property="og:description" content="Il Social di Mythrender è gratuito: pubblica le foto delle tue partite di D&amp;D, scrivi in chat con file fino a 25 MB, invita gli amici alla campagna e trova un tavolo con «Cerco giocatori»."><meta property="og:url" content="https://mythrender.it/social/"><meta property="og:image" content="https://mythrender.it/assets/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Social di Mythrender: chat, foto e tavoli per giocatori di D&amp;D"><meta name="twitter:description" content="Il Social di Mythrender è gratuito: pubblica le foto delle tue partite di D&amp;D, scrivi in chat con file fino a 25 MB, invita gli amici alla campagna e trova un tavolo con «Cerco giocatori»."><meta name="twitter:image" content="https://mythrender.it/assets/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=6"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -41,120 +18,22 @@
   "isPartOf": {"@type": "WebSite", "name": "Mythrender", "url": "https://mythrender.it/"}
 }
 </script>
-</head>
-<body>
-
-<header class="site">
-  <div class="nav-row">
-    <a class="brand" href="../">
-      <img class="d20" src="../assets/d20.svg?v=2" alt="" width="34" height="34">
-      Mythrender
-    </a>
-    <nav class="primary" aria-label="Principale">
-      <a href="../">Home</a>
-      <a href="../chi-sono/">Chi sono</a>
-      <a href="../la-mia-app/">La mia App</a>
-      <a href="../social/" aria-current="page">Social</a>
-      <a href="../#guide">Guide</a>
-      <a href="../faq/">FAQ</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main-content">
-
-<!-- Vista di un post o di un profilo condiviso dall'app (link con ?p= o ?u=) -->
-<div id="viewer" class="soc-viewer" hidden></div>
-
-<div id="landing">
-
-<section class="hero-split">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Dentro l'app · Gratis</span>
-      <h1>Il social di chi gioca a D&amp;D</h1>
-      <p class="lead">Pubblica le foto delle tue partite, segui altri giocatori e scrivi in chat, anche con file e inviti alla campagna. E se ti manca un tavolo, apri un annuncio «Cerco giocatori».</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="../la-mia-app/#download">Scarica Mythrender</a>
-        <a class="btn btn-ghost" href="#funzioni">Cosa puoi fare</a>
-      </div>
-      <p class="platform-row">Gratis, senza pubblicità · serve un profilo solo per il Social</p>
-    </div>
-    <div class="shot-col">
-      <div class="phones">
-        <figure class="phone"><div class="frame"><img src="../assets/screens/social-feed.webp" alt="Feed del Social di Mythrender con un post illustrato, mi piace e commenti" width="780" height="2040" loading="eager"></div></figure>
-        <figure class="phone"><div class="frame"><img src="../assets/screens/social-gioca.webp" alt="Annunci «Cerco giocatori» nel Social di Mythrender" width="780" height="2040" loading="eager"></div></figure>
-      </div>
-      <p class="demo-note">Schermate di esempio, con contenuti dimostrativi.</p>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="funzioni">
-  <div class="wrap">
-    <h2 class="section-title">Tutto quello che serve a un tavolo, in un solo posto</h2>
-    <p class="section-sub">Il Social è la parte di community di Mythrender: niente app in più da installare, niente pubblicità.</p>
-    <div class="grid">
-      <div class="card"><h3>Feed e foto</h3><p>Pubblica fino a 10 foto per post, metti «mi piace», commenta e rispondi, salva i post che ti piacciono e cerca per #hashtag. Il feed è «Per te» oppure solo dei profili che segui.</p></div>
-      <div class="card"><h3>Storie da 24 ore</h3><p>Una foto del tavolo, della mappa o della miniatura appena dipinta, visibile per un giorno.</p></div>
-      <div class="card"><h3>Chat con file</h3><p>Scrivi in privato, manda file fino a 25 MB (come la scheda in PDF) e condividi un post direttamente in chat. I file si cancellano dopo 30 giorni.</p></div>
-      <div class="card"><h3>Inviti ai tavoli</h3><p>Con un tocco mandi a un amico l'invito alla tua campagna: si unisce dal messaggio, senza codici da copiare.</p></div>
-      <div class="card"><h3>Cerco giocatori</h3><p>Apri un annuncio con sistema, giorno e posti liberi, oppure candidati a un tavolo. Chi si candida ti scrive in chat.</p></div>
-      <div class="card"><h3>Profili e follower</h3><p>Segui chi vuoi, tieni il profilo pubblico o rendilo privato e approva tu chi può seguirti.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="feature-row">
-      <div>
-        <span class="badge">Chat</span>
-        <h3>Dalla conversazione al tavolo</h3>
-        <p>Una chat che sa di gioco: allegati, post condivisi e inviti alla campagna dentro la stessa conversazione. Chi non segui ti scrive come richiesta, e tu decidi se accettare.</p>
-        <p><a class="feature-cta" href="../la-mia-app/#download">Scarica Mythrender e prova la chat →</a></p>
-      </div>
-      <div class="shot-col">
-        <div class="phones">
-          <figure class="phone"><div class="frame"><img src="../assets/screens/social-chat.webp" alt="Chat privata di Mythrender con file, invito a una campagna e post condiviso" width="780" height="2040" loading="lazy"></div></figure>
-          <figure class="phone"><div class="frame"><img src="../assets/screens/social-profilo.webp" alt="Profilo di un giocatore nel Social di Mythrender con griglia di post" width="780" height="2040" loading="lazy"></div></figure>
-        </div>
-        <p class="demo-note">Schermate di esempio, con contenuti dimostrativi.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2 class="section-title">Pensato per stare tranquilli</h2>
-    <p class="section-sub">Un posto per giocatori, tenuto in ordine.</p>
-    <div class="grid">
-      <div class="card"><h3>Profilo privato</h3><p>Con il profilo privato approvi tu ogni richiesta di follow. I post restano visibili solo a chi accetti.</p></div>
-      <div class="card"><h3>Blocco e segnalazione</h3><p>Puoi bloccare un profilo e segnalare post, commenti o messaggi che non vanno.</p></div>
-      <div class="card"><h3>File che non restano per sempre</h3><p>Gli allegati in chat si cancellano da soli dopo 30 giorni. Alcuni tipi di file pericolosi sono bloccati.</p></div>
-      <div class="card"><h3>Le tue foto, le tue regole</h3><p>Pubblica solo foto tue o che puoi condividere. Le regole dell'app e la <a href="../privacy-policy/">Privacy Policy</a> spiegano cosa viene conservato.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap" style="text-align:center">
-    <h2 class="section-title">Trova il tuo tavolo</h2>
-    <p class="section-sub">Scarica Mythrender, crea il tuo profilo e apri la scheda «Community». È gratis.</p>
-    <a class="btn btn-primary" href="../la-mia-app/#download">Scarica Mythrender ora</a>
-  </div>
-</section>
-
-</div>
-
-</main>
-
-<footer class="site">
-  <div class="wrap"><span class="copy">© 2026 Mythrender</span><a href="../scheda-personaggio-dnd/">Scheda D&amp;D</a><a href="../creare-personaggio-dnd-5e/">Creare personaggio</a><a href="../bestiario-dnd/">Bestiario</a><a href="../dadi-dnd-online/">Dadi</a><a href="../strumenti-master-dnd/">Strumenti per il Master</a><a href="../social/">Social</a><a href="../faq/">FAQ</a><a href="../privacy-policy/">Privacy Policy</a></div>
-</footer>
-
-<script>
+</head><body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="hd"><div class="wrap">
+<a class="brand" href="../"><img src="../assets/img/lockup-orizzontale.png" alt="Mythrender" width="147" height="42"></a>
+<button class="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="nav" id="nav" aria-label="Principale">
+<a href="../#mondo" aria-current="page">Il mondo</a><a href="../#funzioni" aria-current="page">Funzionalità</a><a href="../la-mia-app/">L’app</a><a href="../faq/">FAQ</a><a href="../chi-sono/">Il creatore</a>
+<a class="btn btn-p" href="../app/">Entra nel mondo</a></nav></div></header>
+<main id="main"><div id="viewer" class="soc-viewer wrap" hidden></div><div id="landing"><section class="ph-head"><div class="wrap"><span class="eyebrow">Dentro l’app · Gratis</span><h1>Il social di chi gioca a D&amp;D</h1><p>Pubblica le foto delle tue partite, segui altri giocatori e scrivi in chat, anche con file e inviti alla campagna. E se ti manca un tavolo, apri un annuncio «Cerco giocatori».</p><p style="margin-top:30px"><a class="btn btn-p" href="../la-mia-app/#download">Scarica Mythrender</a> &nbsp; <a class="btn btn-s" href="#funzioni">Cosa puoi fare</a></p></div></section><section class="sec" style="padding-top:10px"><div class="wrap rv"><div class="phones"><figure class="frame phone"><img src="../assets/screens/social-feed.webp" alt="Feed del Social di Mythrender con un post illustrato, mi piace e commenti" width="780" height="2040" loading="lazy"></figure><figure class="frame phone"><img src="../assets/screens/social-gioca.webp" alt="Annunci «Cerco giocatori» nel Social di Mythrender" width="780" height="2040" loading="lazy"></figure></div><p class="note">Schermate di esempio, con contenuti dimostrativi.</p></div></section><section class="sec" id="funzioni" style="padding-top:0"><div class="wrap"><div class="sec-head rv"><h2>Tutto quello che serve a un tavolo, in un solo posto</h2><p>Il Social è la parte di community di Mythrender: niente app in più da installare, niente pubblicità.</p></div><div class="grid3 rv"><div class="card"><h3>Feed e foto</h3><p>Pubblica fino a 10 foto per post, metti «mi piace», commenta e rispondi, salva i post che ti piacciono e cerca per #hashtag. Il feed è «Per te» oppure solo dei profili che segui.</p></div><div class="card"><h3>Storie da 24 ore</h3><p>Una foto del tavolo, della mappa o della miniatura appena dipinta, visibile per un giorno.</p></div><div class="card"><h3>Chat con file</h3><p>Scrivi in privato, manda file fino a 25 MB (come la scheda in PDF) e condividi un post direttamente in chat. I file si cancellano dopo 30 giorni.</p></div><div class="card"><h3>Inviti ai tavoli</h3><p>Con un tocco mandi a un amico l'invito alla tua campagna: si unisce dal messaggio, senza codici da copiare.</p></div><div class="card"><h3>Cerco giocatori</h3><p>Apri un annuncio con sistema, giorno e posti liberi, oppure candidati a un tavolo. Chi si candida ti scrive in chat.</p></div><div class="card"><h3>Profili e follower</h3><p>Segui chi vuoi, tieni il profilo pubblico o rendilo privato e approva tu chi può seguirti.</p></div></div></div></section><section class="sec demo"><div class="wrap rv"><div class="sec-head"><span class="eyebrow">Chat</span><h2>Dalla conversazione al tavolo</h2><p>Una chat che sa di gioco: allegati, post condivisi e inviti alla campagna dentro la stessa conversazione. Chi non segui ti scrive come richiesta, e tu decidi se accettare.</p></div><div class="phones"><figure class="frame phone"><img src="../assets/screens/social-chat.webp" alt="Chat privata di Mythrender con file, invito a una campagna e post condiviso" width="780" height="2040" loading="lazy"></figure><figure class="frame phone"><img src="../assets/screens/social-profilo.webp" alt="Profilo di un giocatore nel Social di Mythrender con griglia di post" width="780" height="2040" loading="lazy"></figure></div><p class="note">Schermate di esempio, con contenuti dimostrativi.</p><p style="margin-top:26px"><a class="btn btn-p" href="../la-mia-app/#download">Scarica Mythrender e prova la chat</a></p></div></section><section class="sec"><div class="wrap"><div class="sec-head rv"><h2>Pensato per stare tranquilli</h2><p>Un posto per giocatori, tenuto in ordine.</p></div><div class="grid3 rv"><div class="card"><h3>Profilo privato</h3><p>Con il profilo privato approvi tu ogni richiesta di follow. I post restano visibili solo a chi accetti.</p></div><div class="card"><h3>Blocco e segnalazione</h3><p>Puoi bloccare un profilo e segnalare post, commenti o messaggi che non vanno.</p></div><div class="card"><h3>File che non restano per sempre</h3><p>Gli allegati in chat si cancellano da soli dopo 30 giorni. Alcuni tipi di file pericolosi sono bloccati.</p></div><div class="card"><h3>Le tue foto, le tue regole</h3><p>Pubblica solo foto tue o che puoi condividere. Le regole dell'app e la <a href="../privacy-policy/">Privacy Policy</a> spiegano cosa viene conservato.</p></div></div></div></section><section class="cta"><div class="wrap rv"><h2>Trova il tuo tavolo</h2><p>Scarica Mythrender, crea il tuo profilo e apri la scheda «Community». È gratis.</p><a class="btn btn-p" href="../la-mia-app/#download">Scarica Mythrender ora</a></div></section></div></main><footer class="ft"><div class="wrap">
+<div class="ft-g"><div><a class="brand" href="../"><img src="../assets/img/lockup-orizzontale.png" alt="Mythrender" width="147" height="42"></a><p style="margin:16px 0 0;max-width:320px">Il compagno digitale per D&amp;D 5e. Gratuito, in italiano, senza pubblicità.</p></div>
+<div><h5>Mythrender</h5><a href="../app/">Entra nell’app</a><a href="../la-mia-app/">Scarica</a><a href="../faq/">FAQ</a><a href="../chi-sono/">Il creatore</a></div>
+<div><h5>Guide</h5><a href="../bestiario-dnd/">Bestiario D&amp;D</a><a href="../scheda-personaggio-dnd/">Scheda personaggio</a><a href="../creare-personaggio-dnd-5e/">Creare un personaggio</a><a href="../dadi-dnd-online/">Dadi online</a><a href="../strumenti-master-dnd/">Strumenti per il Master</a></div>
+<div><h5>Community</h5><a href="https://discord.gg/JBzqEzEjX" rel="noopener">Discord</a><a href="../social/">Social</a><a href="../privacy-policy/">Privacy</a></div></div>
+<small>Mythrender è un progetto indipendente creato da un fan, non affiliato né approvato da Wizards of the Coast LLC. Dungeons &amp; Dragons e D&amp;D sono marchi dei rispettivi proprietari. Quest’opera include materiale tratto dal System Reference Document 5.2.1 di Wizards of the Coast LLC, concesso in licenza <a style="display:inline" href="https://creativecommons.org/licenses/by/4.0/legalcode" rel="noopener">Creative Commons Attribution 4.0</a>, tradotto, adattato e in parte riscritto da Mythrender. Le parti homebrew sono segnalate come tali. © 2026 Mythrender.</small>
+</div></footer>
+<script src="../assets/js/site.js?v=4" defer></script><script>
 /* Se il link porta un post (?p=) o un profilo (?u=) condiviso dall'app, mostra quello al posto della presentazione. */
 (function(){
   var URL_="https://kvllupuinykufjxgtgsw.supabase.co";
@@ -168,7 +47,7 @@
   function img(p){return URL_+"/storage/v1/object/public/social/"+p;}
   function e(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n;}
   function name(r){return r.nickname?("@"+r.nickname):(r.display_name||"giocatore");}
-  function cta(){var c=e("div","vcard vcta");c.append(e("h2",null,"Entra nella community di Mythrender"),e("p","muted","App gratuita per D&D 5e: schede, dadi, bestiario e un social per giocatori, con chat, file e inviti ai tavoli."));var a=e("a","btn btn-primary","Scarica l'app");a.href="../la-mia-app/#download";a.style.marginTop="12px";c.append(a);return c;}
+  function cta(){var c=e("div","vcard vcta");c.append(e("h2",null,"Entra nella community di Mythrender"),e("p","muted","App gratuita per D&D 5e: schede, dadi, bestiario e un social per giocatori, con chat, file e inviti ai tavoli."));var a=e("a","btn btn-p","Scarica l'app");a.href="../la-mia-app/#download";a.style.marginTop="12px";c.append(a);return c;}
   function avatar(p){var a=e("div","vav");if(p.avatar_path){var i=e("img");i.src=img(p.avatar_path);i.alt="";a.append(i);}else a.textContent=((p.nickname||p.display_name||"?")[0]||"?").toUpperCase();return a;}
   function fail(t){m.textContent="";m.append(e("h1",null,"Contenuto non disponibile"),e("p","muted",t||"Il post non esiste più oppure appartiene a un profilo privato."),cta());}
   function setTitle(t){document.title=t+" | Mythrender";}
@@ -194,6 +73,4 @@
     }).catch(function(){fail("Non riesco a caricare il profilo in questo momento.");});
   }
 })();
-</script>
-</body>
-</html>
+</script></body></html>
