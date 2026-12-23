@@ -129,3 +129,5 @@ details.q,details.q summary,details.q .a{text-align:left}
 .soc-viewer .vstats{display:flex;gap:16px;justify-content:center;color:var(--mist)}.soc-viewer .vcta{padding:26px}
 @media(max-width:900px){.phones .frame.phone{width:44%;min-width:150px}.phones{gap:16px}}
 .prose a.btn,.prose a.btn:hover{text-decoration:none}.prose a.btn-p{color:#14100b}.prose a.btn-s{color:var(--bone)}
+.prose{max-width:740px}.prose p,.prose li{font-size:1.06rem;line-height:1.75}.prose.left p,.prose.left li{font-size:1rem}
+@media(max-width:600px){.prose p,.prose li{font-size:1rem;line-height:1.7}}
