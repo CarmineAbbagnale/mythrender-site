@@ -135,3 +135,4 @@ details.q,details.q summary,details.q .a{text-align:left}
 
 html{scroll-padding-top:84px}
 html.navlock,html.navlock body{overflow:hidden;overscroll-behavior:none}
+html.navlock body::after{content:"";position:fixed;inset:0;background:rgba(0,0,0,.97);z-index:49;pointer-events:auto}
