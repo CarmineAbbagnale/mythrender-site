@@ -1,599 +1,67 @@
 <!doctype html>
-<html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio</title>
-<meta name="description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 1.281 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mythrender | L’app gratuita per D&amp;D 5e: schede, dadi, bestiario e campagne</title><meta name="description" content="Schede personaggio, bestiario con 1.281 mostri, 419 incantesimi, dadi 3D, tavolo tattico 2.5D e campagne multiplayer. Gratuita, in italiano, senza pubblicità.">
 <link rel="canonical" href="https://mythrender.it/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="assets/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="assets/favicon-16x16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#070504">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mythrender">
-<meta property="og:title" content="Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio">
-<meta property="og:description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 1.281 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
-<meta property="og:url" content="https://mythrender.it/">
-<meta property="og:image" content="https://mythrender.it/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="it_IT">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mythrender | L'app gratuita per D&amp;D 5e: schede, dadi, bestiario e compendio">
-<meta name="twitter:description" content="Mythrender è l'app gratuita per D&amp;D 5e in italiano: scheda personaggio che si calcola da sola, 1.281 mostri, 419 incantesimi, dadi e campagne. Senza pubblicità.">
-<meta name="twitter:image" content="https://mythrender.it/assets/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/nav.js"></script>
-<style>
-:root{--ink:#080706;--gold:#E0A83C;--ivory:#EAE2D3}
-.mhero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;background:radial-gradient(90% 70% at 80% 40%,rgba(224,168,60,.16),transparent 62%),radial-gradient(70% 60% at 10% 100%,rgba(150,40,30,.14),transparent 60%),#080706}
-.mhero-shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(224,168,60,.45);box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 70px rgba(224,168,60,.18);aspect-ratio:16/9;background:#000}.mhero-video{width:100%;height:100%;object-fit:cover;display:block}.mhero-inner{width:min(1280px,100%);margin:0 auto;padding:0 5vw;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
-.mhero-overlay{display:none}
-.mhero-content{padding:90px 0 100px;color:var(--ivory)}
-.mhero-eyebrow{display:block;color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin-bottom:26px}
-.mhero h1{font-family:"Cinzel",serif;font-size:clamp(2.2rem,3.5vw,3.5rem);line-height:1.1;font-weight:700;max-width:1000px;margin:0;text-shadow:0 4px 40px rgba(0,0,0,.6)}
-.mhero h1 span{color:var(--gold)}
-.mhero-desc{max-width:600px;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.75;color:#e3d9c4;margin:26px 0 34px}
-.mhero-actions{display:flex;flex-wrap:wrap;gap:14px}
-.mbtn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;padding:0 26px;font:700 .84rem "Work Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:background .2s,transform .2s,border-color .2s;cursor:pointer}
-.mbtn-primary{background:var(--gold);color:#100D08;border:1px solid var(--gold)}
-.mbtn-primary:hover{background:#F0BD58;transform:translateY(-2px)}
-.mbtn-secondary{background:rgba(15,12,9,.5);color:var(--ivory);border:1px solid rgba(224,168,60,.6)}
-.mbtn-secondary:hover{background:rgba(224,168,60,.14);transform:translateY(-2px)}
-.mbtn-ghost{color:#cbbfa9;border:1px solid transparent}
-.mbtn-ghost:hover{color:var(--gold)}
-.mbtn:active{transform:scale(.98)}
-.mbtn:focus-visible,.mhero-scroll:focus-visible{outline:3px solid #F0BD58;outline-offset:4px}
-.mhero-meta{margin-top:34px;color:#a99f90;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
-.mhero-meta i{color:var(--gold);margin:0 10px;font-style:normal}
-.mhero-scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:#a99f90;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;text-align:center;text-decoration:none}
-.mhero-scroll span{display:block;margin-top:8px;color:var(--gold);font-size:1.3rem}
-.pillars{padding:84px 0;text-align:center}
-.pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px;text-align:left}
-.pillar{background:linear-gradient(180deg,rgba(224,168,60,.08),rgba(255,255,255,.015));border:1px solid rgba(224,168,60,.28);border-radius:14px;padding:26px 22px}
-.pillar h3{font-family:"Cinzel",serif;color:var(--gold);margin:0 0 10px;font-size:1.2rem}
-.pillar p{color:#d6cbb6;line-height:1.65;font-size:.95rem}
-.pillar a{color:var(--gold);font-weight:600;text-decoration:none}
-.pillar a:hover{text-decoration:underline}
-.pillar-note{margin-top:22px;font-size:.8rem;color:#8d8372}
-.final-cta{padding:96px 0;text-align:center;background:radial-gradient(900px 400px at 50% 0,rgba(224,168,60,.18),transparent 65%),#0b0805}
-.final-cta h2{font-family:"Cinzel",serif;font-size:clamp(1.8rem,4vw,3rem);margin:0 0 14px}
-.final-cta p{color:#cbbfa9;line-height:1.7;margin:0 0 28px}
-.final-cta .cta-sub{margin:18px 0 0;font-size:.85rem;color:#a99f90;letter-spacing:.06em}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:none}
-@media(max-width:900px){.pillar-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){
- .mhero-shot{display:none}.mhero-inner{grid-template-columns:1fr;padding:0}
- .mhero{background:radial-gradient(120% 70% at 50% 0,rgba(224,168,60,.22),transparent 60%),#080706}
- .mhero-overlay{background:linear-gradient(0deg,rgba(8,7,6,.97) 0%,rgba(8,7,6,.7) 58%,rgba(8,7,6,.3) 100%)}
- .mhero-content{padding:100px 24px 100px}
- .mhero-actions{flex-direction:column}.mbtn{width:100%}
- .mhero-meta{line-height:2}
- .pillar-grid{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.mhero-shot{display:none!important}.reveal{opacity:1!important;transform:none!important}}
-</style>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="assets/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#090A0D">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Mythrender"><meta property="og:title" content="Mythrender | L’app gratuita per D&amp;D 5e: schede, dadi, bestiario e campagne"><meta property="og:description" content="Schede personaggio, bestiario con 1.281 mostri, 419 incantesimi, dadi 3D, tavolo tattico 2.5D e campagne multiplayer. Gratuita, in italiano, senza pubblicità."><meta property="og:url" content="https://mythrender.it/"><meta property="og:image" content="https://mythrender.it/assets/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Mythrender | L’app gratuita per D&amp;D 5e: schede, dadi, bestiario e campagne"><meta name="twitter:description" content="Schede personaggio, bestiario con 1.281 mostri, 419 incantesimi, dadi 3D, tavolo tattico 2.5D e campagne multiplayer. Gratuita, in italiano, senza pubblicità."><meta name="twitter:image" content="https://mythrender.it/assets/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=5"><link rel="preload" as="image" href="assets/img/hero-desktop.jpg" media="(min-width:901px)" fetchpriority="high"><link rel="preload" as="image" href="assets/img/hero-mobile.jpg" media="(max-width:900px)" fetchpriority="high"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mythrender", "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Android, iOS, Web", "softwareVersion": "1.176.0", "url": "https://mythrender.it/", "description": "App gratuita in italiano per D&D 5e: schede personaggio, dadi 3D, bestiario, compendio, tavolo tattico 2.5D e campagne multiplayer.", "inLanguage": "it", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Carmine"}}</script>
+</head><body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="hd"><div class="wrap">
+<a class="brand" href="./"><img src="assets/img/lockup-orizzontale.png" alt="Mythrender" width="147" height="42"></a>
+<button class="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+<nav class="nav" id="nav" aria-label="Principale">
+<a href="#mondo" aria-current="page">Il mondo</a><a href="#funzioni" aria-current="page">Funzionalità</a><a href="la-mia-app/">L’app</a><a href="faq/">FAQ</a><a href="chi-sono/">Il creatore</a>
+<a class="btn btn-p" href="app/">Entra nel mondo</a></nav></div></header>
+<main id="main">
+<section class="hero" id="home"><div class="hero-media">
+<picture><source media="(max-width:900px)" srcset="assets/img/hero-mobile.jpg"><img src="assets/img/hero-desktop.jpg" alt="" fetchpriority="high" width="1672" height="941"></picture>
+<video id="heroVideo" muted loop playsinline preload="none" data-d="assets/video/hero-desktop.mp4" data-m="assets/video/hero-mobile.mp4" aria-hidden="true" tabindex="-1"></video></div>
+<div class="wrap hero-in"><img class="hero-logo" src="assets/img/simbolo-128.png" alt="Simbolo di Mythrender: un drago che avvolge un d20" width="76" height="100"><span class="eyebrow">Il compagno digitale per D&amp;D 5e</span>
+<h1>Il mondo è tuo.<br><em>La storia è tua.</em></h1>
+<p class="lead">Personaggi, creature, incantesimi, battaglie e campagne. Tutto quello che serve per vivere D&amp;D 5e, in un unico ambiente digitale gratuito e in italiano.</p>
+<div class="actions"><a class="btn btn-p" href="app/">Entra in Mythrender</a><a class="btn btn-s" href="#mondo">Scopri il mondo</a></div>
+<div class="tags">Gratuita<i>✦</i>In italiano<i>✦</i>Senza pubblicità</div></div></section>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://mythrender.it/#website",
-      "url": "https://mythrender.it/",
-      "name": "Mythrender",
-      "inLanguage": "it-IT",
-      "publisher": {"@id": "https://mythrender.it/#autore"}
-    },
-    {
-      "@type": "Person",
-      "@id": "https://mythrender.it/#autore",
-      "name": "Carmine",
-      "url": "https://mythrender.it/chi-sono/"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://mythrender.it/#app",
-      "name": "Mythrender",
-      "applicationCategory": "GameApplication",
-      "applicationSubCategory": "Companion per giochi di ruolo",
-      "operatingSystem": "Windows, macOS, Android, iOS (dal browser)",
-      "softwareVersion": "1.176.0",
-      "inLanguage": "it-IT",
-      "isAccessibleForFree": true,
-      "url": "https://mythrender.it/",
-      "downloadUrl": "https://mythrender.it/la-mia-app/#download",
-      "image": "https://mythrender.it/assets/og-image.png",
-      "screenshot": [
-        "https://mythrender.it/assets/screens/app-scheda.webp",
-        "https://mythrender.it/assets/screens/app-bestiario.webp",
-        "https://mythrender.it/assets/screens/app-ricerca.webp"
-      ],
-      "description": "App gratuita in italiano per D&D 5e: scheda personaggio che si calcola da sola, bestiario con 1.281 mostri, 419 incantesimi, 449 tesori, dadi, ricerca globale, campagne e Dungeon della Discesa. Senza pubblicità.",
-      "featureList": [
-        "Scheda personaggio D&D 5e con calcolo automatico di modificatori, CA e bonus",
-        "Bestiario con 1.281 mostri filtrabili per tipo, taglia e grado di sfida",
-        "Compendio con 419 incantesimi, 270 talenti e 449 tesori",
-        "Ricerca globale con Ctrl+K",
-        "Dadi con risultato coerente con l'animazione",
-        "Campagne multiplayer con mappa e segnalini condivisi",
-        "Funziona offline, senza account"
-      ],
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-      "author": {"@id": "https://mythrender.it/#autore"}
-    }
-  ]
-}
-</script>
-</head>
-<body>
+<section class="sec" id="mondo"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">Il mondo di Mythrender</span><h2>Non è solo una scheda personaggio. È il tuo mondo di gioco.</h2><p>Dal primo personaggio all’ultimo scontro, dalla preparazione del Dungeon Master alle avventure condivise: ogni elemento della campagna è a portata di mano.</p></div>
+<div class="row rv"><div class="ph tall"><img data-px src="assets/img/eroe.jpg" alt="Illustrazione di un guerriero in armatura, eroe di una campagna fantasy" loading="lazy" width="1024" height="1280"></div>
+<div><span class="eyebrow">Il tuo eroe</span><h3>Ogni dettaglio sotto controllo.</h3><p>Crea il personaggio e lascia che Mythrender faccia i calcoli: caratteristiche, competenze, equipaggiamento, risorse, privilegi e avanzamento sempre aggiornati.</p>
+<ul class="ticks"><li>Scheda che si calcola da sola</li><li>Classi ufficiali e homebrew, livelli dal 1 al 30</li><li>Dadi 3D con cronologia dei tiri</li></ul><a class="more" href="scheda-personaggio-dnd/">Scopri la scheda <span>→</span></a></div></div>
+<div class="row rev rv"><div class="ph sq"><img data-px src="assets/img/drago.jpg" alt="Illustrazione pittorica di un drago adulto" loading="lazy" width="1024" height="1024"></div>
+<div><span class="eyebrow">Le creature</span><h3>1.281 creature. Infinite minacce.</h3><p>Dal più piccolo insetto al drago più temibile: un bestiario illustrato con filtri per tipo, taglia, grado di sfida e origine. Trova quello che cerchi oppure forgia una creatura tutta tua.</p><a class="more" href="bestiario-dnd/">Apri il bestiario <span>→</span></a></div></div>
+<div class="row rv"><div class="ph"><img data-px src="assets/img/tavolo.jpg" alt="Campo di battaglia isometrico in un cortile di fortezza in rovina" loading="lazy" width="1672" height="941"></div>
+<div><span class="eyebrow">Il campo di battaglia</span><h3>Non immaginare la battaglia. Vivila.</h3><p>Un tavolo tattico 2.5D con pedine, altezze, coperture e oggetti che bloccano il movimento. Organizza lo scontro, condividilo con il gruppo e proiettalo su uno schermo esterno.</p>
+<ul class="ticks"><li>Iniziativa, mappe e scontri in 2.5D</li><li>Oggetti che danno copertura e bloccano il passo</li><li>Proiezione su TV o secondo schermo</li></ul><a class="more" href="dadi-dnd-online/">Prova i dadi <span>→</span></a></div></div>
+<div class="row rev rv" id="funzioni"><div class="ph"><img data-px src="assets/img/biblioteca.jpg" alt="Biblioteca arcana con un grimorio luminoso" loading="lazy" width="1672" height="941"></div>
+<div><span class="eyebrow">Il Dungeon Master</span><h3>Il mondo non si costruisce da solo.</h3><p>Prepara le campagne, gestisci PNG, fazioni e negozi, organizza gli scontri e crea dungeon. Gli strumenti del Master vivono nello stesso ambiente di gioco, insieme al compendio: 419 incantesimi, talenti, oggetti e regole.</p><a class="more" href="strumenti-master-dnd/">Strumenti per il Master <span>→</span></a></div></div>
+</div></section>
 
-<header class="site">
-  <div class="nav-row">
-    <a class="brand" href="./">
-      <img class="d20" src="assets/d20.svg?v=2" alt="" width="34" height="34">
-      Mythrender
-    </a>
-    <nav class="primary" aria-label="Principale">
-      <a href="./" aria-current="page">Home</a>
-      <a href="chi-sono/">Chi sono</a>
-      <a href="la-mia-app/">La mia App</a>
-      <a href="social/">Social</a>
-      <a href="#guide">Guide</a>
-      <a href="faq/">FAQ</a>
-    </nav>
-  </div>
-</header>
+<section class="sec keyart"><div class="wrap rv"><span class="eyebrow">L’identità</span><h2>Due forze. Un solo mondo.</h2><p class="lead2">La furia del drago, il potere della magia e il destino degli avventurieri. Mythrender è il luogo in cui ogni storia prende forma.</p><figure class="kv"><img src="assets/img/keyart.jpg" alt="Illustrazione ufficiale di Mythrender: un drago infuocato, un mago con bastone arcano, il logo con drago e d20 e un tavolo da gioco con dadi e mappa" width="1254" height="1254" loading="lazy"></figure></div></section>
 
-<div class="stats-strip" aria-label="Statistiche del sito">
-  <div class="wrap stats-strip-inner">
-    <span class="stat"><span class="ico">👁</span> <strong id="stat-visits">–</strong> visite</span>
-    <span class="stat"><span class="ico">⬇</span> <strong id="stat-downloads">–</strong> download</span>
-  </div>
-</div>
+<section class="sec demo"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">L’app in azione</span><h2>Una campagna. Ogni schermo.</h2><p>Dal computer allo smartphone fino alla TV del tavolo. E quando la connessione manca, le funzioni di base restano con te.</p></div>
+<div class="devs rv"><div class="frame"><video data-lazy data-src="assets/video/mythrender-pc.mp4" poster="assets/screens/app-tavolo-25d.webp" muted loop playsinline preload="none" aria-label="Registrazione dello schermo dell’app su computer"></video></div>
+<div class="frame phone"><video data-lazy data-src="assets/video/mythrender-mobile.mp4" poster="assets/video/mythrender-mobile-poster.jpg" muted loop playsinline preload="none" aria-label="Registrazione dello schermo dell’app su smartphone"></video></div></div>
+<p class="note">Registrazioni reali dell’app, in aggiornamento con la prossima versione.</p></div></section>
 
-<main id="main-content">
+<section class="sec"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">In numeri</span><h2>Tutto quello che serve al tavolo</h2></div>
+<div class="nums rv"><div class="num"><b data-count="1281">1.281</b><span>Creature</span></div><div class="num"><b data-count="419">419</b><span>Incantesimi</span></div><div class="num"><b data-count="449">449</b><span>Tesori</span></div><div class="num"><b>0 €</b><span>Senza pubblicità</span></div></div>
+<p class="foot-note">Numeri riferiti all’ultima versione; classi e contenuti SRD e homebrew sono indicati nell’app.</p></div></section>
 
-<section class="mhero" id="home">
-  <div class="mhero-overlay"></div>
-  <div class="mhero-inner">
-  <div class="mhero-content">
-    <span class="mhero-eyebrow">Il compagno digitale per D&amp;D 5e</span>
-    <h1>La tua avventura.<br><span>Il tuo mondo.</span></h1>
-    <p class="mhero-desc">Personaggi, bestiario, incantesimi, combattimenti e campagne multiplayer. Tutto in un'unica app gratuita, in italiano, senza pubblicità.</p>
-    <div class="mhero-actions">
-      <a class="mbtn mbtn-primary" href="app/">Entra in Mythrender</a>
-      <a class="mbtn mbtn-secondary" href="#video">▶ Guarda il video</a>
-      <a class="mbtn mbtn-ghost" href="la-mia-app/#download">Scarica per PC e Mac</a>
-    </div>
-    <div class="mhero-meta">Gratuita <i>✦</i> Telefono, tablet e computer <i>✦</i> Funziona offline</div>
-  </div>
-  <div class="mhero-shot"><video class="mhero-video" id="mheroVideo" muted loop playsinline preload="none" poster="assets/screens/app-tavolo-25d.webp" aria-hidden="true" tabindex="-1"></video></div>
-  </div>
-  <a class="mhero-scroll" href="#cosa" aria-label="Scorri">Scopri Mythrender<span>↓</span></a>
-</section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Sempre in evoluzione</span><h2>Le novità recenti</h2></div>
+<div class="news rv"><div class="nw"><small>1.176</small><h4>Oggetti fisici</h4><p>Barili, casse e muri al tavolo: bloccano il movimento e danno copertura.</p></div><div class="nw"><small>1.175</small><h4>Scontro in 2.5D</h4><p>Il combattimento tattico passa in prospettiva, con altezze e profondità.</p></div><div class="nw"><small>1.174</small><h4>Proiezione</h4><p>Mostra mappa e scontri sulla TV del tavolo, senza spoiler per i giocatori.</p></div><div class="nw"><small>1.173</small><h4>321 animali</h4><p>Il bestiario naturale cresce: dagli insetti ai grandi predatori.</p></div></div></div></section>
 
-<section class="alt">
-  <div class="wrap">
-    <div class="stats-row">
-      <div class="stat"><span class="num">1.281</span><span class="lbl">mostri nel bestiario D&amp;D</span></div>
-      <div class="stat"><span class="num">449</span><span class="lbl">tesori e oggetti magici</span></div>
-      <div class="stat"><span class="num">419</span><span class="lbl">incantesimi D&amp;D nel compendio</span></div>
-      <div class="stat"><span class="num">37</span><span class="lbl">classi, ufficiali e homebrew</span></div>
-      <div class="stat"><span class="num">0 €</span><span class="lbl">per sempre, senza pubblicità</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="cosa" class="pillars">
-  <div class="wrap">
-    <span class="eyebrow">Tutto al tavolo</span>
-    <h2 class="section-title">Quattro modi di vivere D&amp;D, in un'app sola</h2>
-    <div class="pillar-grid">
-      <article class="pillar reveal"><h3>Il tuo personaggio</h3><p>Scheda che si calcola da sola: modificatori, CA, bonus, risorse, condizioni, concentrazione, equipaggiamento e avanzamento di livello.</p><a href="scheda-personaggio-dnd/">Scopri la scheda →</a></article>
-      <article class="pillar reveal"><h3>Il mondo di gioco</h3><p>1.281 mostri, 419 incantesimi, 270 talenti e 449 tesori da cercare in un attimo, con ricerca globale Ctrl+K.</p><a href="bestiario-dnd/">Apri il bestiario →</a></article>
-      <article class="pillar reveal"><h3>Il tavolo da gioco</h3><p>Iniziativa, mappe tattiche, pedine, dadi e scontri anche in 2.5D, con oggetti che bloccano il movimento e danno copertura.</p><a href="dadi-dnd-online/">Prova i dadi →</a></article>
-      <article class="pillar reveal"><h3>Il Dungeon Master</h3><p>Campagne multiplayer, schermo del DM, PNG, fazioni, negozi, dungeon generati e proiezione su uno schermo esterno.</p><a href="strumenti-master-dnd/">Strumenti per il Master →</a></article>
-    </div>
-    <p class="pillar-note">I numeri si riferiscono all'ultima versione. Le classi comprendono quelle SRD e quelle homebrew di Mythrender; le fonti sono indicate nell'app.</p>
-  </div>
-</section>
-
-<section class="alt" id="novita">
-  <div class="wrap">
-    <h2 class="section-title">Novità</h2>
-    <p class="section-sub">Mythrender si aggiorna da sola: ecco le ultime novità, dalla più recente.</p>
-    <div class="news-list">
-      <div class="news-item">
-        <span class="badge">v1.173 → v1.176</span>
-        <h3>Tavolo tattico in 2.5D, oggetti con proprietà fisiche, 321 animali e proiezione su TV</h3>
-        <p>Il tavolo Scontro si apre in 2.5D, con altezze da alzare e abbassare e pedine sempre al loro posto. 86 oggetti di scena (barili, colonne, tavoli, casse, alberi) hanno punti ferita, CA, copertura, peso e blocco di movimento e vista, in tutti i tavoli: la copertura entra nel calcolo degli attacchi e un oggetto si può distruggere. Il Bestiario cresce di 321 animali, dagli insetti ai colossi marini, ognuno con la sua scheda. Dallo Schermo DM scegli cosa proiettare su un secondo schermo o sulla TV: tavolo, nero, un messaggio o un'immagine, e i giocatori vedono solo quello. Impostazioni riordinate a fisarmonica, download completo dei contenuti per giocare offline, dadi rapidi opzionali e spostabili, mondi creabili dallo Schermo DM e grafica premium su tutta l'app.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.156 → v1.172</span>
-        <h3>Grafica rinnovata, Forgia e Classi nuove, community con ruoli</h3>
-        <p>Tutta l'app ha un nuovo aspetto in blu notte e oro: lista degli eroi con ricerca, scheda personaggio, Bestiario e Compendio con filtri a scomparsa, banner illustrato e navigazione a cinque voci. La Forgia parte da «Crea da zero» o da un modello e le Classi sono una griglia con ricerca. Nel mini gioco i menu hanno lo stesso stile, la barra dadi mostra solidi sfaccettati e il bottino dopo la vittoria non si blocca più. In Community arrivano ruoli, badge e sanzioni per chi modera.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.150 → v1.155</span>
-        <h3>Hollowmark dipinta, Mercato nero, spedizioni e mestieri avanzati</h3>
-        <p>La Città è una scena dipinta in stile Final Fantasy Tactics Advance, con le botteghe da toccare. Nuovo Mercato nero (dal livello 8): merce rara che cambia ogni sei ore, a prezzi alti e con qualche rischio. Dieci ambienti dipinti, trappole e oggetti sulle mappe, sei boss con la loro grafica, sei mestieri avanzati (Paladino, Duellante, Arcimago, Assassino, Custode, Signore della guerra) e le Spedizioni, per mandare i compagni a cercare oro e ricompense mentre sei via. Menu e pulsanti hanno uno stile nuovo, con musica 8-bit opzionale in battaglia.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.149</span>
-        <h3>Colore e Ferro: la Battaglia Tattica ha una nuova grafica</h3>
-        <p>Nella Battaglia Tattica, in stile Final Fantasy Tactics, i personaggi sono sprite dipinti con pose di riposo, camminata e attacco. Terreni con texture, luci, nebbia, particelle ed effetti sonori rendono ogni scontro più leggibile e più vivo. La vista si può ruotare con i tasti Q ed E o con i pulsanti nella barra.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.142 → v1.148</span>
-        <h3>Compagnia, mestieri, combo, farming e lavoro passivo</h3>
-        <p>Assumi reclute in Locanda, scegli tra sei mestieri e impara abilità che poi usi ovunque. In battaglia ogni uccisione carica la combo: a dieci cariche diventa un critico brutale. Su un piano di dungeon completato puoi attivare il farming e ricevere oro, risorse, drop ed esperienza per ogni secondo reale. Il lavoro passivo è tornato a funzionare e non ha tetto di accumulo. Non compaiono più compagni non assunti e l'oro iniziale è 1000. La versione web su <a href="app/">mythrender.it/app</a> è sempre aggiornata.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.141</span>
-        <h3>Usi di classe, slot incantesimo e riposi</h3>
-        <p>La scheda ora conta da sola gli usi di classe (Ira, Recuperare energie, Incanalare divinità, Punti concentrazione e altri) e li ripristina con i riposi. Gli slot incantesimo diventano caselle da toccare, anche per il Patto del warlock, e puoi lanciare un incantesimo dalla scheda con avviso se perdi la Concentrazione. Riposo lungo allineato alle regole 2024, Dadi Vita corretti per il multiclasse, tasto «Annulla riposo» e filtri più ricchi nella lista degli incantesimi.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.140</span>
-        <h3>Personaggi fino al livello 20, regole nello scontro e app web offline</h3>
-        <p>Nella creazione guidata scegli il livello di partenza, fino al 20, con sottoclasse, incantesimi e talenti passo passo. Nello scontro c'è la ricerca rapida delle regole, al tavolo il giocatore gestisce la propria reazione e, se il DM lo abilita, l'auto-cura, e il tracker è più comodo da telefono. Il backup completo ora ripristina tutto in modo sicuro: se qualcosa va storto i tuoi dati restano com'erano. La versione web su <a href="app/">mythrender.it/app</a> si installa dal browser e si apre anche senza connessione dopo la prima visita.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.116 → v1.135</span>
-        <h3>Dati al sicuro, annulla turno e dungeon con seme</h3>
-        <p>Copia di sicurezza automatica prima di ripristini e aggiornamenti, avviso se un salvataggio non riesce e indicatore «Offline». Nel combattimento puoi annullare il turno, il carico trasportato si calcola in kg, l'accessibilità è migliorata e i dungeon si rigenerano identici con il seme. Nuove illustrazioni per sottoclassi e Manuali di abilità.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.113</span>
-        <h3>Una nuova apertura: il dado, il critico, il fuoco</h3>
-        <p>All'avvio compare un d20 3D che rotola sul simbolo di Mythrender, mette a segno un 20 naturale e accende la scritta tra le fiamme. La versione completa si vede una volta al giorno, poi diventa più breve. Un tocco la salta, e dalle Impostazioni si può spegnere.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.112</span>
-        <h3>Social: chat con file, inviti ai tavoli e «Cerco giocatori»</h3>
-        <p>Scrivi in privato ad altri giocatori, manda file fino a 25 MB (si cancellano dopo 30 giorni), invita un amico alla tua campagna con un tocco e trova un tavolo con gli annunci «Cerco giocatori». Profili privati con richieste di follow, feed «Per te» e «Seguiti», link per condividere post e profili. <a href="social/">Scopri il Social →</a></p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.111</span>
-        <h3>La Community diventa un social per giocatori</h3>
-        <p>Foto delle tue partite (fino a 10 per post), storie da 24 ore, «mi piace», commenti con risposte, post salvati, hashtag e profili con follower. Con blocco e segnalazione per tenere il posto in ordine.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.110</span>
-        <h3>Ricerca globale, salvataggio sicuro e mini gioco adattivo</h3>
-        <p>Premi Ctrl+K (su telefono: «Altro» e poi «Cerca») e trovi mostri, incantesimi, tesori, talenti e classi senza cambiare schermata. Compare «Salvato ✓» a ogni salvataggio, e prima di ogni eliminazione l'app conserva una copia dei tuoi dati, ripristinabile dalle Impostazioni. Il bestiario carica a blocchi, quindi resta fluido anche su telefoni modesti. Il Dungeon della Discesa ora si adatta alla finestra, anche a tutto schermo.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.103.0</span>
-        <h3>Il trofeo Campione dei Campioni</h3>
-        <p>Trova ogni mostro del bestiario, ogni pezzo di equipaggiamento esistente, un Oggetto Leggendario di grado massimo (10/10) e supera il Dungeon delle Divinità: il trofeo 🏆 compare accanto al tuo nome ovunque nell'app. Una nuova scheda Trofei nel Compendio segue il progresso in tempo reale.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.100.0 → v1.102.0</span>
-        <h3>Livello 1000, mestieri e storia dei personaggi</h3>
-        <p>Il tetto di livello è stato spostato da 20 a 1000. Ogni eroe ha ora una sua storia, un mestiere che lavora da solo mentre non giochi, e un Compendio unico per bestiario, leggendari e mestieri. La creazione del personaggio è diventata un percorso guidato in 4 passi.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.99.0</span>
-        <h3>Enigmi nei dungeon del Dungeon della Discesa</h3>
-        <p>Leve e forzieri sigillati, indovinelli, sequenze da ricordare, teletrasporti ingannevoli e forzieri-mimic: ogni dungeon ora li propone con intensità crescente in base alla profondità. Oltre il livello 17 si sblocca anche un nuovo dungeon, la Torre del Mago Folle, con nuove abilità e talenti.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.65.0</span>
-        <h3>Il dado 3D mostra sempre il numero vero</h3>
-        <p>L'animazione del lancio ora combacia sempre, al 100%, col risultato scritto: i dadi 3D con fisica realistica restano disponibili come opzione da attivare in Impostazioni, per chi li preferisce comunque.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.64.0</span>
-        <h3>Nuova identità visiva, ispirata a Diablo IV</h3>
-        <p>Nero profondo, bagliore rosso sangue, bronzo e osso al posto dell'oro caldo: l'intera app ha una veste grafica più cupa e drammatica.</p>
-      </div>
-      <div class="news-item">
-        <span class="badge">v1.63.0</span>
-        <h3>Schermo del Dungeon Master riorganizzato</h3>
-        <p>Le schede dello Schermo del DM sono ora raggruppate per funzione (Al tavolo, Mondo vivo, Narrazione, Intelligenza Artificiale), più facili da trovare a colpo d'occhio durante la partita.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="cinema" id="video">
-  <style>
-    .cinema{background:radial-gradient(1200px 500px at 50% -10%,rgba(224,168,60,.16),transparent 60%),#0b0805;padding:72px 0}
-    .cinema .wrap{max-width:1180px;text-align:center}
-    .cinema .eyebrow{display:inline-block;margin-bottom:8px}
-    .cinema-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,.7fr);gap:36px;align-items:center;margin-top:34px}
-    .cine{position:relative;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(224,168,60,.35)}
-    .cine video{display:block;width:100%;height:auto;background:#000}
-    .cine.phone{border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 8px #181210,0 0 0 9px rgba(224,168,60,.4);max-width:290px;margin:0 auto}
-    .cine-full{position:absolute;right:12px;top:12px;z-index:2;background:rgba(10,8,5,.78);color:#f1e7d4;border:1px solid rgba(224,168,60,.55);border-radius:999px;padding:8px 14px;font:600 .82rem 'Work Sans',sans-serif;cursor:pointer;min-height:40px;backdrop-filter:blur(6px)}
-    .cine-full:hover{background:rgba(224,168,60,.25)}
-    .cine-cap{text-align:center;color:#b9a480;font-size:.88rem;margin-top:12px}
-    .gallery-premium{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:40px}
-    .gallery-premium figure{margin:0;border-radius:16px;overflow:hidden;background:#120d08;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 0 1px rgba(224,168,60,.28);transition:transform .3s,box-shadow .3s}
-    .gallery-premium figure:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(224,168,60,.6)}
-    .gallery-premium img{display:block;width:100%;height:auto}
-    .gallery-premium figcaption{padding:14px 18px 18px;text-align:left}
-    .gallery-premium figcaption b{display:block;font-family:Cinzel,serif;color:#e0a83c;font-size:1.02rem;margin-bottom:4px}
-    .gallery-premium figcaption span{color:#b9a480;font-size:.9rem;line-height:1.5}
-    @media(max-width:860px){.cinema-grid{grid-template-columns:1fr}.cine.phone{max-width:260px}}
-    @media(prefers-reduced-motion:reduce){.gallery-premium figure{transition:none}}
-  </style>
-  <div class="wrap">
-    <span class="eyebrow">Guarda Mythrender in azione</span>
-    <h2 class="section-title">Il tavolo, il bestiario e lo schermo del DM, in movimento</h2>
-    <p class="section-sub">Registrazioni reali dell'app, su computer e su telefono. Tocca «Schermo intero» per guardarle a tutto schermo.</p>
-    <div class="cinema-grid">
-      <div>
-        <div class="cine">
-          <video id="vpc" controls playsinline preload="metadata" poster="assets/video/mythrender-pc-poster.jpg" aria-label="Mythrender su computer: bestiario, tavolo tattico in 2.5D, proiezione su schermo esterno">
-            <source src="assets/video/mythrender-pc.mp4" type="video/mp4">
-          </video>
-          <button class="cine-full" type="button" data-target="vpc">⛶ Schermo intero</button>
-        </div>
-        <p class="cine-cap">Su PC: bestiario, tavolo Scontro in 2.5D con oggetti fisici e proiezione su TV</p>
-      </div>
-      <div>
-        <div class="cine phone">
-          <video id="vmo" controls playsinline preload="metadata" poster="assets/video/mythrender-mobile-poster.jpg" aria-label="Mythrender su smartphone: bestiario, tavolo tattico in 2.5D, proiezione su schermo esterno">
-            <source src="assets/video/mythrender-mobile.mp4" type="video/mp4">
-          </video>
-          <button class="cine-full" type="button" data-target="vmo">⛶</button>
-        </div>
-        <p class="cine-cap">Su smartphone, in verticale</p>
-      </div>
-    </div>
-    <div class="gallery-premium">
-      <figure><img src="assets/screens/app-tavolo-25d.webp" alt="Tavolo Scontro in 2.5D di Mythrender con pedine, barili, colonne e tavoli" width="1920" height="1080" loading="lazy"><figcaption><b>Tavolo tattico in 2.5D</b><span>Altezze, pedine e oggetti di scena con proprietà fisiche: copertura, PF, CA e blocco del movimento.</span></figcaption></figure>
-      <figure><img src="assets/screens/app-tavolo-scontro.webp" alt="Tavolo Scontro 2D di Mythrender con oggetti di scena e terreno" width="1920" height="1080" loading="lazy"><figcaption><b>Scontro dallo Schermo DM</b><span>Griglia, terreno e oggetti. La copertura entra da sola nel calcolo degli attacchi.</span></figcaption></figure>
-      <figure><img src="assets/screens/app-proiezione.webp" alt="Pannello di proiezione su schermo esterno di Mythrender" width="1920" height="1080" loading="lazy"><figcaption><b>Proietta solo ciò che vuoi</b><span>Finestra per TV o secondo monitor: mappa, nero, messaggio o immagine, scelti dal DM.</span></figcaption></figure>
-      <figure><img src="assets/screens/app-bestiario-animali.webp" alt="Bestiario di Mythrender con gli animali illustrati" width="1920" height="1080" loading="lazy"><figcaption><b>1.281 creature</b><span>Con 321 animali nuovi, dagli insetti giganti ai colossi marini.</span></figcaption></figure>
-      <figure><img src="assets/screens/app-impostazioni.webp" alt="Impostazioni di Mythrender ordinate a fisarmonica" width="1920" height="1080" loading="lazy"><figcaption><b>Impostazioni in ordine</b><span>Gruppi chiari, download completo dei contenuti e uso offline.</span></figcaption></figure>
-    </div>
-  </div>
-  <script>document.querySelectorAll('.cine-full').forEach(function(b){b.addEventListener('click',function(){var v=document.getElementById(b.dataset.target);var f=v.requestFullscreen||v.webkitRequestFullscreen||v.webkitEnterFullscreen;if(f){try{f.call(v)}catch(e){}}if(v.play)v.play().catch(function(){})})});</script>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2 class="section-title">Un compagno digitale, non l'ennesima app di dadi</h2>
-    <p class="section-sub">Ogni schermata è pensata per restare al tavolo, non per portartene via.</p>
-
-    <div class="feature-row">
-      <div>
-        <span class="badge">Scheda personaggio</span>
-        <h3>Tutto il personaggio, sempre a portata di tocco</h3>
-        <p>Caratteristiche, tiri salvezza, competenze, privilegi guadagnati livello per livello: la scheda si aggiorna da sola quando sali di livello, senza calcoli a mano. <a href="scheda-personaggio-dnd/">Come funziona la scheda →</a></p>
-        <p>Esporta la scheda in PDF quando vuoi stamparla o condividerla fuori dall'app.</p>
-        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e crea la tua scheda →</a></p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-scheda.webp" alt="Scheda personaggio di Mythrender con caratteristiche, progressione livello per livello e privilegi guadagnati" width="1600" height="1029" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row reverse new">
-      <div>
-        <span class="badge">Novità v1.8.0</span>
-        <h3>Allineamento e tratti da roleplay</h3>
-        <p>In creazione scegli l'allineamento del tuo personaggio su due assi (ordine e moralità), con la spiegazione di cosa comporta al tavolo per ciascuno dei nove risultati possibili.</p>
-        <p>Poi definisci tratto caratteriale, ideale, legame e difetto: scegli un suggerimento standard o scrivi il tuo. Il narratore IA li userà per restare coerente con chi hai creato.</p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-ruolo.webp" alt="Passo Ruolo della creazione personaggio in Mythrender: scelta dell'allineamento e dei tratti da roleplay" width="1600" height="882" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row">
-      <div>
-        <span class="badge">Bestiario</span>
-        <h3>1.281 mostri, filtrati come li cerchi davvero</h3>
-        <p>Per tipo, taglia, grado di sfida o origine: mostri ufficiali e creazioni homebrew fianco a fianco, ognuno segnalato per quello che è. Ogni scheda ha la sua illustrazione. <a href="bestiario-dnd/">Scopri il bestiario →</a></p>
-        <p>Puoi anche crearne di nuovi nella Forgia, per una campagna che ha bisogno di un mostro che non esiste ancora.</p>
-        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e sfoglia i 1.281 mostri →</a></p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-bestiario.webp" alt="Bestiario di Mythrender con 1.281 mostri filtrabili per tipo, taglia e grado di sfida" width="1600" height="970" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row reverse new">
-      <div>
-        <span class="badge">Novità v1.110</span>
-        <h3>Cerca in tutta l'app con Ctrl+K</h3>
-        <p>Scrivi «drago» e vedi insieme mostri, incantesimi e talenti. Ignora gli accenti, si usa con le frecce e Invio, e apre subito la scheda giusta. Su telefono la trovi in «Altro».</p>
-        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e provala →</a></p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-ricerca.webp" alt="Ricerca globale di Mythrender: cercando «drago» compaiono incantesimi e mostri con tipo, taglia e grado di sfida" width="1280" height="760" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row new">
-      <div>
-        <span class="badge">Novità v1.112</span>
-        <h3>Un social per chi gioca a D&amp;D</h3>
-        <p>Pubblica le foto delle tue partite, segui altri giocatori, scrivi in chat e manda la scheda in PDF. Con un tocco inviti un amico alla tua campagna, e con «Cerco giocatori» trovi un tavolo o ne apri uno.</p>
-        <p>I profili possono essere privati, i file in chat si cancellano dopo 30 giorni e ogni post si può segnalare. Gratis, come il resto dell'app.</p>
-        <p><a class="feature-cta" href="social/">Scopri il Social di Mythrender →</a></p>
-      </div>
-      <div class="shot-col">
-        <div class="phones">
-          <figure class="phone"><div class="frame"><img src="assets/screens/social-feed.webp" alt="Feed del Social di Mythrender con un post illustrato, mi piace e commenti" width="780" height="2040" loading="lazy"></div></figure>
-          <figure class="phone"><div class="frame"><img src="assets/screens/social-chat.webp" alt="Chat privata del Social di Mythrender con file, invito a una campagna e post condiviso" width="780" height="2040" loading="lazy"></div></figure>
-        </div>
-        <p class="demo-note">Schermate di esempio, con contenuti dimostrativi.</p>
-      </div>
-    </div>
-
-    <div class="feature-row reverse new">
-      <div>
-        <span class="badge">Novità v1.113</span>
-        <h3>Si apre con un 20 naturale</h3>
-        <p>Il d20 rotola sul simbolo del drago, atterra sul numero più alto e la scritta Mythrender si accende lettera dopo lettera, in mezzo al fuoco. Dura pochi secondi, la versione completa compare una volta al giorno e si salta con un tocco.</p>
-      </div>
-      <div class="shot-col">
-        <div class="phones">
-          <figure class="phone"><div class="frame"><img src="assets/screens/intro-critico.webp" alt="Intro di Mythrender: d20 3D con un 20 critico e una palla di fuoco" width="720" height="1280" loading="lazy"></div></figure>
-          <figure class="phone"><div class="frame"><img src="assets/screens/intro-logo.webp" alt="Intro di Mythrender: la scritta in oro tra le fiamme" width="720" height="1280" loading="lazy"></div></figure>
-        </div>
-      </div>
-    </div>
-
-    <section class="band" style="margin:48px 0; border-radius:20px;">
-      <div class="wrap" style="text-align:center">
-        <h2 class="section-title">1.281 mostri, 419 incantesimi, zero scuse</h2>
-        <p class="section-sub">Tutto quello che vedi è già nell'app, gratis, senza pubblicità e senza account obbligatorio.</p>
-        <a class="btn btn-primary" href="la-mia-app/#download">Scarica Mythrender ora</a>
-      </div>
-    </section>
-
-    <div class="feature-row reverse">
-      <div>
-        <span class="badge">Compendio</span>
-        <h3>Le regole, senza sfogliare i manuali</h3>
-        <p>419 incantesimi, talenti, privilegi, oggetti, background e condizioni: cerca, filtra per livello, scuola o classe, e trova la regola esatta in pochi secondi.</p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-compendio.webp" alt="Compendio delle regole di Mythrender con incantesimi filtrabili per livello, scuola e classe" width="1600" height="1000" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row reverse new">
-      <div>
-        <span class="badge">Novità v1.99.0</span>
-        <h3>Dungeon della Discesa: un mini-gioco di ruolo dentro l'app</h3>
-        <p>Forgia un eroe (sei stirpi, sei classi) e scendi in un dungeon a turni con combattimenti a dadi veri: ogni vittoria porta oro, bottino ed esperienza, da spendere a Hollowmark tra Mercante, Forgia, Gilda degli Avventurieri, Locanda e Tempio.</p>
-        <p>Da questa versione ogni dungeon nasconde anche leve e forzieri sigillati, indovinelli, sequenze da ricordare, teletrasporti ingannevoli e forzieri-mimic, con intensità crescente mano a mano che si scende: oltre il livello 17 si sblocca la Torre del Mago Folle.</p>
-        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e scendi nel dungeon →</a></p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-dungeon.webp" alt="Hollowmark, il rifugio del Dungeon della Discesa in Mythrender, con Mercante, Forgia, Gilda degli Avventurieri, Locanda e Tempio" width="1600" height="1000" loading="lazy">
-      </div>
-    </div>
-
-    <div class="feature-row new">
-      <div>
-        <span class="badge">Novità v1.103.0</span>
-        <h3>Il trofeo Campione dei Campioni</h3>
-        <p>Trova ogni mostro del bestiario, ogni pezzo di equipaggiamento esistente, un Oggetto Leggendario di grado massimo e supera il Dungeon delle Divinità: il trofeo compare accanto al tuo nome ovunque nell'app.</p>
-        <p>Una nuova scheda Trofei nel Compendio segue il progresso in tempo reale, mostro per mostro e oggetto per oggetto, fino allo sblocco.</p>
-        <p><a class="feature-cta" href="la-mia-app/#download">Scarica Mythrender e inizia la caccia ai trofei →</a></p>
-      </div>
-      <div class="shot-col shot-frame">
-        <div class="bar"><span></span><span></span><span></span></div>
-        <img src="assets/screens/app-trofei.webp" alt="Scheda Trofei del Compendio in Mythrender con il trofeo Campione dei Campioni sbloccato" width="1600" height="1000" loading="lazy">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="guide">
-  <div class="wrap">
-    <h2 class="section-title">Guide per giocare meglio</h2>
-    <p class="section-sub">Cinque approfondimenti sulle parti dell'app che si usano di più, dalla creazione del personaggio al tavolo del Master.</p>
-    <div class="news-list">
-      <div class="news-item"><h3><a href="scheda-personaggio-dnd/">Scheda personaggio D&amp;D 5e online e gratis</a></h3><p>Cosa calcola da sola, come sale di livello e come si esporta in PDF.</p></div>
-      <div class="news-item"><h3><a href="bestiario-dnd/">Bestiario D&amp;D in italiano: 1.281 mostri</a></h3><p>Filtri per tipo, taglia e grado di sfida, e come crearne di nuovi.</p></div>
-      <div class="news-item"><h3><a href="creare-personaggio-dnd-5e/">Come creare un personaggio D&amp;D 5e passo dopo passo</a></h3><p>Specie, classe, caratteristiche, background e ruolo con la creazione guidata.</p></div>
-      <div class="news-item"><h3><a href="dadi-dnd-online/">Dadi D&amp;D online: tiri, vantaggio e svantaggio</a></h3><p>Il lanciatore di dadi dell'app e perché il risultato mostrato è sempre quello vero.</p></div>
-      <div class="news-item"><h3><a href="strumenti-master-dnd/">Strumenti per il Dungeon Master di D&amp;D 5e</a></h3><p>Tracciatore di scontri, mappa e segnalini condivisi, campagne e dungeon.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap" style="text-align:center">
-    <h2 class="section-title">Hai domande su Mythrender?</h2>
-    <p class="section-sub">Dai un'occhiata alle domande più frequenti oppure scrivimi direttamente.</p>
-    <a class="btn btn-primary" href="faq/">Consulta le domande frequenti</a>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2 class="section-title">Domande frequenti</h2>
-    <p class="section-sub">Hai dubbi su come scaricare l'app o come funziona il multiplayer? Trova le risposte alle domande più comuni nella sezione dedicata.</p>
-    <div class="faq-columns">
-      <div class="faq-item open">
-        <button class="faq-q" aria-expanded="true"><span>L'app è davvero gratuita?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>Sì. Mythrender è gratuita, senza pubblicità e senza acquisti in-app, su qualsiasi piattaforma.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Serve un account per usarla?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>No. Le funzioni base funzionano offline, senza account. <a href="faq/">Continua a leggere nelle FAQ →</a></p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Su quali piattaforme è disponibile?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>Windows, macOS, e anche Android e iOS direttamente dal browser. <a href="faq/">Continua a leggere nelle FAQ →</a></p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Il bestiario include mostri homebrew?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>Sì, insieme a quelli ufficiali. <a href="faq/">Continua a leggere nelle FAQ →</a></p></div>
-      </div>
-      <div class="faq-item open">
-        <button class="faq-q" aria-expanded="true"><span>Come funziona il multiplayer?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>Crei o ti unisci a una campagna condivisa: tutti i giocatori vedono gli stessi personaggi, la stessa mappa di battaglia e gli stessi segnalini in tempo reale.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>Posso esportare o condividere la scheda?</span><span class="icon">+</span></button>
-        <div class="faq-a"><p>Sì, come file. <a href="faq/">Continua a leggere nelle FAQ →</a></p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta">
-  <div class="wrap">
-    <h2>Il prossimo capitolo inizia adesso</h2>
-    <p>Prepara il personaggio. Raduna il gruppo. Costruisci il tuo mondo.<br>Mythrender è pronta ad accompagnarti al tavolo.</p>
-    <a class="mbtn mbtn-primary" href="app/">Entra in Mythrender</a>
-    <p class="cta-sub">Gratuita. In italiano. Per giocatori e Dungeon Master.</p>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="contact-card">
-      <h2 class="section-title" style="margin-bottom:4px">Contatti</h2>
-      <p style="color:var(--muted)">Mythrender è un progetto indipendente, senza sede fisica: puoi scrivermi in qualsiasi momento via email.</p>
-      <div class="email">twitabomb@gmail.com</div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="site">
-  <div class="wrap"><span class="copy">© 2026 Mythrender. Progetto indipendente, non affiliato né approvato da Wizards of the Coast. Dungeons &amp; Dragons è un marchio dei rispettivi proprietari.</span><a href="scheda-personaggio-dnd/">Scheda D&amp;D</a><a href="creare-personaggio-dnd-5e/">Creare personaggio</a><a href="bestiario-dnd/">Bestiario</a><a href="dadi-dnd-online/">Dadi</a><a href="strumenti-master-dnd/">Strumenti per il Master</a><a href="social/">Social</a><a href="faq/">FAQ</a><a href="privacy-policy/">Privacy Policy</a></div>
-</footer>
-
-<script src="assets/faq.js"></script>
-<script src="assets/stats.js"></script>
-<script>
-(function(){
-var rm=matchMedia("(prefers-reduced-motion: reduce)"),mob=matchMedia("(max-width: 760px)"),v=document.getElementById("mheroVideo");
-function go(){if(!v||rm.matches||mob.matches||(navigator.connection&&navigator.connection.saveData)||v.getAttribute("src"))return;v.src="assets/video/mythrender-pc.mp4";v.play().catch(function(){});}
-if(document.readyState==="complete")go();else addEventListener("load",go,{once:true});
-var els=document.querySelectorAll(".reveal");
-if("IntersectionObserver" in window&&!rm.matches){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visible");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}else els.forEach(function(el){el.classList.add("visible")});
-})();
-</script>
-
-</body>
-</html>
+<section class="cta"><div class="wrap rv"><h2>La prossima avventura comincia qui.</h2><p>Il tuo personaggio ti aspetta. Il tuo mondo è pronto.</p><a class="btn btn-p" href="app/">Inizia a giocare gratis</a></div></section>
+</main><footer class="ft"><div class="wrap">
+<div class="ft-g"><div><a class="brand" href="./"><img src="assets/img/lockup-orizzontale.png" alt="Mythrender" width="147" height="42"></a><p style="margin:16px 0 0;max-width:320px">Il compagno digitale per D&amp;D 5e. Gratuito, in italiano, senza pubblicità.</p></div>
+<div><h5>Mythrender</h5><a href="app/">Entra nell’app</a><a href="la-mia-app/">Scarica</a><a href="faq/">FAQ</a><a href="chi-sono/">Il creatore</a></div>
+<div><h5>Guide</h5><a href="bestiario-dnd/">Bestiario D&amp;D</a><a href="scheda-personaggio-dnd/">Scheda personaggio</a><a href="creare-personaggio-dnd-5e/">Creare un personaggio</a><a href="dadi-dnd-online/">Dadi online</a><a href="strumenti-master-dnd/">Strumenti per il Master</a></div>
+<div><h5>Community</h5><a href="https://discord.gg/JBzqEzEjX" rel="noopener">Discord</a><a href="social/">Social</a><a href="privacy-policy/">Privacy</a></div></div>
+<small>Mythrender è un progetto indipendente creato da un fan, non affiliato né approvato da Wizards of the Coast LLC. Dungeons &amp; Dragons e D&amp;D sono marchi dei rispettivi proprietari. Quest’opera include materiale tratto dal System Reference Document 5.2.1 di Wizards of the Coast LLC, concesso in licenza <a style="display:inline" href="https://creativecommons.org/licenses/by/4.0/legalcode" rel="noopener">Creative Commons Attribution 4.0</a>, tradotto, adattato e in parte riscritto da Mythrender. Le parti homebrew sono segnalate come tali. © 2026 Mythrender.</small>
+</div></footer>
+<script src="assets/js/site.js?v=4" defer></script></body></html>
