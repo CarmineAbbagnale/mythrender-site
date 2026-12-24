@@ -1,11 +1,11 @@
 {
-  "version": "1.103.0",
+  "version": "1.178.0",
   "htmlUrl": "https://raw.githubusercontent.com/CarmineAbbagnale/rollone-desktop/main/rollone.html",
-  "sha256": "e8d9c0030ef5a50e5f4899719d88748d767bcf575202c1a7283ccd119a389d71",
+  "sha256": "b05a5e38e9304b2cc846019fa734ed7cc866f663554021381344276707f618c8",
   "apk": {
     "minVersionName": "1.13.0",
     "downloadUrl": "https://carmineabbagnale.github.io/mythrender-site/la-mia-app/#download",
-    "notice": "Nuovo pacchetto Android (Mythrender-1.13.0.apk): finalmente nome \"Mythrender\" e icona corretta sulla schermata home, non più i vecchi \"Fumble RPG\". Stessa firma e stesso ID app di sempre: si aggiorna senza bisogno di disinstallare."
+    "notice": "Novità 1.178.0 (beta): creazione personaggi corretta (specie, sesso, scelte di classe 2024, Umano e tratti di specie), tiri e scheda rivisti, minigioco tattico più completo, VTT e iniziativa più sicuri, contenuti rinominati e riscritti in forma originale con compatibilità dei vecchi salvataggi, nuovo design, pedine 2.5D illustrate."
   },
   "desktop": {
     "minVersionName": "1.8.0",
