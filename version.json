@@ -1,10 +1,10 @@
 {
-  "version": "1.81.0",
+  "version": "1.177.0",
   "htmlUrl": "https://raw.githubusercontent.com/CarmineAbbagnale/rollone-desktop/main/rollone.html",
-  "sha256": "5de08d630ac64199c9cad7aed2f9147ead374d18bfcb56873ea068200c6685ca",
+  "sha256": "6a413e8be2668c10a2599cafd99ba57afc97294fe00165d0e986694451175aef",
   "apk": {
     "minVersionName": "1.12.3",
     "downloadUrl": "https://mythrender.it/la-mia-app/#download",
-    "notice": "Il sito ora si chiama mythrender-site (prima fumblerpg-site): solo l'indirizzo e' cambiato, nessun dato o account perso. Aggiornato anche il link di accesso per conferma email e recupero password."
+    "notice": "Novità 1.177.0: bestiario con 320 animali illustrati, Tavolo 2.5D con texture e pedine rifinite, modali e tema scuro in stile sito, minigioco più leggibile su mobile."
   }
 }
