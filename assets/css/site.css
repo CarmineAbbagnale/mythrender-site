@@ -193,3 +193,5 @@ html .rv{opacity:1;transform:none}html.js .rv{transform:translateY(18px)}html.js
 h1,h2{text-wrap:balance}.ft small{margin-left:auto;margin-right:auto}
 @media(prefers-reduced-motion:reduce){html.js .rv{transform:none}}
 @media(max-width:700px){.pil picture img{aspect-ratio:4/3}}
+/* durata e peso del video: su telefono parte la versione verticale (stessa soglia di video.js) */
+.d-tel{display:none}@media(max-width:700px){.d-pc{display:none}.d-tel{display:inline}}
