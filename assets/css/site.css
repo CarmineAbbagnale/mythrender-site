@@ -56,7 +56,7 @@ h1,h2,h3{font-family:"Cinzel",serif;font-weight:700;line-height:1.12;margin:0;co
 .news{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.nw{border-top:2px solid var(--gold);padding-top:18px}.nw small{color:var(--ember);font-weight:700;letter-spacing:.14em;font-size:.72rem}.nw h4{margin:8px 0;font-family:"Cinzel",serif;font-size:1.05rem;color:#F1E9D8}.nw p{margin:0;color:var(--mist);font-size:.92rem;line-height:1.6}
 /* cta */
 .cta{position:relative;text-align:center;padding:150px 0;overflow:hidden;isolation:isolate}
-.cta::before{content:"";position:absolute;inset:0;z-index:-2;background:url("../img/hero-desktop.webp") center/cover;opacity:.5}.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#090A0D,rgba(9,10,13,.55) 40%,#090A0D)}
+.cta::before{content:"";position:absolute;inset:0;z-index:-2;background:center/cover no-repeat;opacity:.5}.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#090A0D,rgba(9,10,13,.55) 40%,#090A0D)}
 .cta h2{font-size:clamp(2rem,4.6vw,3.8rem);max-width:820px;margin:0 auto 20px}.cta p{color:var(--bone);max-width:520px;margin:0 auto 36px}
 /* page head */
 .ph-head{padding:170px 0 70px;text-align:center;background:radial-gradient(70% 90% at 50% 0,rgba(182,154,98,.14),transparent 70%)}
@@ -195,3 +195,28 @@ h1,h2{text-wrap:balance}.ft small{margin-left:auto;margin-right:auto}
 @media(max-width:700px){.pil picture img{aspect-ratio:4/3}}
 /* durata e peso del video: su telefono parte la versione verticale (stessa soglia di video.js) */
 .d-tel{display:none}@media(max-width:700px){.d-pc{display:none}.d-tel{display:inline}}
+
+/* === 1.183: schermate vere dell'app, versione PC e versione telefono === */
+.vers-t{display:none}@media(max-width:700px){.vers-p{display:none}.vers-t{display:block}}
+/* testata: testo e finestra dell'app */
+.hero.app{min-height:0;display:block;text-align:left;background:radial-gradient(60% 70% at 78% 40%,rgba(193,107,55,.2),transparent 70%),radial-gradient(50% 60% at 10% 10%,rgba(182,154,98,.12),transparent 70%),#090A0D}
+.hero.app::after{display:none}.hero.app .wrap{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:48px;align-items:center;padding-top:128px;padding-bottom:72px;width:min(1360px,100%)}
+.hero.app h1{font-size:clamp(2.3rem,4.1vw,3.9rem)}.hero.app p.lead{margin:20px 0 28px}.hero.app .actions{justify-content:flex-start}.hero.app .tags{text-align:left;margin-top:26px}
+.win{margin:0}.win .fr{display:block;border:1px solid rgba(217,188,126,.5);border-radius:14px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 70px rgba(193,107,55,.16);background:#000}.win img{width:100%;height:auto}.win figcaption{margin-top:12px;font-size:.88rem;color:var(--mist);text-align:center}
+/* lettore: copertina presa dal video, titolo sotto e non sopra l'interfaccia */
+.vid-play{aspect-ratio:1440/900;background:linear-gradient(180deg,#181B21,#0C0D11)}.vid-play::before{display:none}.vid-play picture{display:block;height:90%}.vid-play picture img{width:100%;height:100%;object-fit:cover;object-position:top}
+.vid-t{height:10%;align-items:center;padding:0 22px;border-top:1px solid rgba(182,154,98,.45)}.vid-t b{font:700 1.08rem "Manrope",sans-serif;color:#F1E9D8}
+.vid-ic{top:45%}.vid video{aspect-ratio:1440/900}.vid video.vert{aspect-ratio:720/1560;max-height:86vh;width:auto;max-width:100%}
+.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 30px;max-width:1180px;margin:0 auto}.vg .vid{max-width:none;width:100%}.vg article{min-width:0;scroll-margin-top:90px}.vg h3{font-size:1.3rem;margin:0 0 8px}.vg article>p{margin:0 0 16px;color:var(--mist);font-size:.98rem;line-height:1.6}.vg .vid-ic{width:64px;height:64px;margin:-32px 0 0 -32px}.vg .vid-ic::after{left:25px;top:19px;border-left-width:20px;border-block-width:13px}.vg .vid-t{padding:0 16px}.vg .vid-t b{font-size:.98rem}.vg .tr{margin-top:10px}.vg .tr summary{padding:10px 16px;font-size:.92rem}
+.vg .solo{grid-column:1/-1;max-width:760px;margin:0 auto;width:100%}.vg article>p.go{margin:10px 0 0}
+/* schermate affiancate: quattro sul PC in orizzontale, sul telefono in verticale */
+.sch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.sch figure{margin:0}.sch .fr{display:block;border:1px solid rgba(182,154,98,.35);border-radius:12px;overflow:hidden;background:#000}.sch img{width:100%;height:auto}.sch figcaption{margin-top:10px;font-size:.93rem;color:var(--mist);text-align:center}.sch.tre{grid-template-columns:repeat(3,minmax(0,1fr))}.sch.una{grid-template-columns:minmax(0,1000px);justify-content:center}
+.com{display:grid;grid-template-columns:1fr 1.6fr;gap:44px;align-items:center}.com h2{font-size:clamp(1.8rem,3.2vw,2.7rem);margin-bottom:16px}.com p{color:var(--mist)}.com dl{margin:0 0 26px}.com dt{font-weight:700;color:var(--gold2);margin-top:14px}.com dd{margin:2px 0 0;color:var(--bone)}
+.cta::before{background-image:url("../img/v183-cripta.webp");opacity:.55}
+.split .pic picture,.pil picture{display:block}
+@media(max-width:1100px) and (min-width:901px){.nav{gap:16px}.nav a{font-size:.82rem}}
+@media(max-width:900px){.hero.app .wrap{grid-template-columns:1fr;gap:34px;padding-top:104px;padding-bottom:44px;text-align:center}.hero.app p.lead{margin:16px auto 24px}.hero.app .tags{text-align:center}.com{grid-template-columns:1fr;gap:28px}.com .txt{text-align:center}.vg{grid-template-columns:1fr}}
+@media(max-width:700px){.win{max-width:290px;margin:0 auto}.win .fr{border-radius:26px;border-width:3px}
+ .vid{max-width:430px}.vid-play{aspect-ratio:720/986}.vid-play picture{height:91.3%}.vid-t{height:8.7%;padding:0 14px}
+ .sch,.sch.tre{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.sch .fr{border-radius:16px}.sch.una{grid-template-columns:minmax(0,280px)}.sch figcaption{font-size:.86rem}
+ .pil picture img{aspect-ratio:4/3}}
