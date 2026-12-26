@@ -1,10 +1,10 @@
 {
-  "version": "1.179.7",
+  "version": "1.180.2",
   "htmlUrl": "https://raw.githubusercontent.com/CarmineAbbagnale/rollone-desktop/main/rollone.html",
-  "sha256": "5a4327eb7c5191d353bb82a7d1ed9a24d2e5265a3f8fc28484576c7237589247",
+  "sha256": "08e7aec126bd131f2910f4cf2d3c05b58780658a1b5d6fac2e0318e50d2a64ca",
   "apk": {
     "minVersionName": "1.12.3",
     "downloadUrl": "https://mythrender.it/la-mia-app/#download",
-    "notice": "Novità 1.179.7: nella creazione del personaggio, scegliendo «Femmina» l'anteprima della specie mostra il ritratto femminile. Torna visibile il pulsante «Nuovo Personaggio» su telefono e le illustrazioni di Zombie, Bandito, Cultista, Viverna, Vampiro e Idra nel Dungeon della Discesa. Salvataggi invariati."
+    "notice": "Novità 1.180.2: la scheda Eroe si legge bene su tutti i telefoni, la finestra dei danni non finisce più dietro al tavolo 2.5D, le torce in battaglia non coprono i personaggi. Dalla 1.180.1: 265 illustrazioni nuove. Ogni tesoro e ogni oggetto del compendio ora ha la sua immagine, Hollowmark ha una nuova veduta notturna e ogni dungeon la sua copertina. Nello schieramento il campo di battaglia si vede intero sul telefono, con i comandi in una riga sotto. Dalla 1.180.0: dungeon rifatto con luci, ombre, oggetti e mostri visibili, stanza sicura, esperienza a tutta la Compagnia, talenti da ogni schermata, «Ottimizza personaggio». Salvataggi invariati."
   }
 }
