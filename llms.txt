@@ -1,28 +1,36 @@
 # Mythrender
 
-> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 960 mostri, compendio con 419 incantesimi, 270 talenti e 449 tesori, lanciatore di dadi, ricerca globale, campagne multiplayer e un mini gioco di dungeon. Funziona offline e non richiede un account.
+> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 1.282 creature illustrate, compendio con 417 incantesimi, 118 talenti, 434 oggetti e 449 tesori, dadi, tavolo tattico 2.5D, campagne multiplayer e un minigioco di dungeon con la città di Hollowmark. Le funzioni di base si usano offline e senza account.
 
-Autore: Carmine, progetto indipendente. Contatto: twitabomb@gmail.com. Le regole si basano sulle SRD di D&D pubblicate da Wizards of the Coast con licenza Creative Commons; il materiale homebrew è sempre segnalato come tale.
+Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Contatto: twitabomb@gmail.com. Le regole si basano sulla SRD 5.2.1 (Creative Commons Attribution 4.0); il materiale homebrew è segnalato come tale.
 
 ## Piattaforme
-- Windows e macOS (app scaricabile)
-- Android e iOS dal browser (web app installabile)
+- Windows e macOS (app scaricabile), Android (APK)
+- iPhone, iPad e ogni browser (web app installabile)
 - Costo: 0 euro, nessuna pubblicità, nessun acquisto in-app
-- Stato: Pathfinder 2e in lavorazione, per ora disponibile solo D&D 5e
+- Pathfinder 2e è in lavorazione: oggi è disponibile solo D&D 5e
 
 ## Pagine principali
-- [Home](https://mythrender.it/): panoramica, novità e funzioni
+- [Home](https://mythrender.it/): panoramica, video principale e novità della 1.180
+- [Come funziona](https://mythrender.it/come-funziona/): sette video con trascrizione, capitolo per capitolo
+- [Hollowmark](https://mythrender.it/hollowmark/): la città del minigioco e il mondo condiviso, con regole e numeri
 - [Scarica l'app](https://mythrender.it/la-mia-app/): download e istruzioni di installazione
 - [Scheda personaggio D&D 5e](https://mythrender.it/scheda-personaggio-dnd/): cosa calcola la scheda, creazione guidata, PDF
-- [Bestiario D&D](https://mythrender.it/bestiario-dnd/): 960 mostri, filtri, scontri, creazione di mostri
+- [Creare un personaggio D&D 5e](https://mythrender.it/creare-personaggio-dnd-5e/): la creazione guidata
+- [Bestiario D&D](https://mythrender.it/bestiario-dnd/): 1.282 creature, filtri, scontri, creazione di mostri
 - [Dadi D&D online](https://mythrender.it/dadi-dnd-online/): dadi, vantaggio e svantaggio
-- [Creare un personaggio D&D 5e](https://mythrender.it/creare-personaggio-dnd-5e/): i cinque passi della creazione guidata
-- [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, mappa condivisa, mostri e tesori
-- [Social](https://mythrender.it/social/): feed di foto, chat con file, inviti ai tavoli, annunci «Cerco giocatori», profili privati
+- [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, tavolo 2.5D, generatori
+- [Social](https://mythrender.it/social/): feed, chat, inviti ai tavoli, annunci «Cerco giocatori»
 - [Domande frequenti](https://mythrender.it/faq/): gratuità, account, offline, dati, aggiornamenti
 - [Chi sono](https://mythrender.it/chi-sono/): chi ha creato l'app
 - [Privacy Policy](https://mythrender.it/privacy-policy/)
 
-## Numeri verificati (versione 1.113.0, dicembre 2026)
-- 960 mostri nel bestiario (400 SRD, 560 homebrew), tutti illustrati
-- 419 incantesimi, 270 talenti, 449 tesori, 37 classi, 60 specie
+## Hollowmark, le regole del mondo condiviso
+- Il mondo avanza ogni 90 minuti, un giorno di gioco dura 6 ore reali
+- Botteghe con merce fissa e prezzi legati all'economia della regione (da 0,7 a 1,8 volte il listino); prenotazione con anticipo del 5%, merce riservata per 8 giorni di gioco
+- Penale di 1,5 volte il prezzo se si rinuncia; bottega chiusa 8 ore reali alla morte del gestore
+- I personaggi seguono regole scritte, non un'intelligenza artificiale generativa
+
+## Numeri verificati (versione 1.180.1, 26/12/2026)
+- 1.282 creature nel bestiario, tutte illustrate
+- 417 incantesimi, 118 talenti, 434 oggetti, 449 tesori, 37 classi, 60 specie, 12 dungeon
