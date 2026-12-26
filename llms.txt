@@ -11,7 +11,7 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Pathfinder 2e è in lavorazione: oggi è disponibile solo D&D 5e
 
 ## Pagine principali
-- [Home](https://mythrender.it/): panoramica, video principale e novità della 1.180
+- [Home](https://mythrender.it/): panoramica, video principale e novità della 1.183
 - [Come funziona](https://mythrender.it/come-funziona/): sette video con trascrizione, capitolo per capitolo
 - [Hollowmark](https://mythrender.it/hollowmark/): la città del minigioco e il mondo condiviso, con regole e numeri
 - [Scarica l'app](https://mythrender.it/la-mia-app/): download e istruzioni di installazione
@@ -31,6 +31,6 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Penale di 1,5 volte il prezzo se si rinuncia; bottega chiusa 8 ore reali alla morte del gestore
 - I personaggi seguono regole scritte, non un'intelligenza artificiale generativa
 
-## Numeri verificati (versione 1.180.1, 26/12/2026)
+## Numeri verificati (versione 1.183.0, 26/12/2026)
 - 1.282 creature nel bestiario, tutte illustrate
 - 417 incantesimi, 118 talenti, 434 oggetti, 449 tesori, 37 classi, 60 specie, 12 dungeon
