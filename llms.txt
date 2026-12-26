@@ -1,6 +1,6 @@
 # Mythrender
 
-> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 1.282 creature illustrate, compendio con 417 incantesimi, 118 talenti, 434 oggetti e 449 tesori, dadi, tavolo tattico 2.5D, campagne multiplayer e un minigioco di dungeon con la città di Hollowmark. Le funzioni di base si usano offline e senza account.
+> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 1.282 creature illustrate, compendio con 417 incantesimi, 118 talenti, 434 oggetti e 449 tesori, dadi, tavolo tattico 2.5D, campagne multiplayer, una Community con reel, storie e chat, e un minigioco di dungeon con la città di Hollowmark. Le funzioni di base si usano offline e senza account.
 
 Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Contatto: twitabomb@gmail.com. Le regole si basano sulla SRD 5.2.1 (Creative Commons Attribution 4.0); il materiale homebrew è segnalato come tale.
 
@@ -11,8 +11,8 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Pathfinder 2e è in lavorazione: oggi è disponibile solo D&D 5e
 
 ## Pagine principali
-- [Home](https://mythrender.it/): panoramica, video principale e novità della 1.183
-- [Come funziona](https://mythrender.it/come-funziona/): sette video con trascrizione, capitolo per capitolo
+- [Home](https://mythrender.it/): video panoramica, novità della 1.183 e Community
+- [Come funziona](https://mythrender.it/come-funziona/): nove video brevi con trascrizione, in versione PC e telefono
 - [Hollowmark](https://mythrender.it/hollowmark/): la città del minigioco e il mondo condiviso, con regole e numeri
 - [Scarica l'app](https://mythrender.it/la-mia-app/): download e istruzioni di installazione
 - [Scheda personaggio D&D 5e](https://mythrender.it/scheda-personaggio-dnd/): cosa calcola la scheda, creazione guidata, PDF
@@ -20,7 +20,7 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - [Bestiario D&D](https://mythrender.it/bestiario-dnd/): 1.282 creature, filtri, scontri, creazione di mostri
 - [Dadi D&D online](https://mythrender.it/dadi-dnd-online/): dadi, vantaggio e svantaggio
 - [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, tavolo 2.5D, generatori
-- [Social](https://mythrender.it/social/): feed, chat, inviti ai tavoli, annunci «Cerco giocatori»
+- [Community](https://mythrender.it/social/): post, reel fino a 60 secondi, storie di 24 ore, chat con vocali e file, inviti ai tavoli, annunci «Cerco giocatori»
 - [Domande frequenti](https://mythrender.it/faq/): gratuità, account, offline, dati, aggiornamenti
 - [Chi sono](https://mythrender.it/chi-sono/): chi ha creato l'app
 - [Privacy Policy](https://mythrender.it/privacy-policy/)
