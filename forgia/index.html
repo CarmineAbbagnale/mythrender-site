@@ -1,0 +1,26 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dalla Forgia di Mythrender</title><meta name="robots" content="noindex">
+<meta name="description" content="Una creazione condivisa dalla Forgia di Mythrender, l'app D&amp;D 5e in italiano.">
+<meta property="og:title" content="Dalla Forgia di Mythrender"><meta property="og:description" content="Guarda la creazione e aggiungila alle tue.">
+<style>body{margin:0;background:#0f1012;color:#ece7dc;font:16px/1.5 system-ui,sans-serif;display:flex;justify-content:center;padding:24px 16px}
+main{width:100%;max-width:460px;text-align:center}img{max-width:100%;border-radius:16px;border:1px solid rgba(182,154,98,.35)}h1{font:600 26px Georgia,serif;overflow-wrap:anywhere;margin:16px 0 4px}
+.m{opacity:.75}p.d{text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}a.b{display:block;margin:20px 0;padding:14px;border-radius:12px;background:#caa45c;color:#161208;font-weight:700;text-decoration:none}
+footer{font-size:14px}footer a{color:#caa45c;margin:0 8px}</style></head><body><main id="m"><p role="status">Carico la creazione…</p></main>
+<script>
+(async()=>{const m=document.getElementById("m"),id=new URLSearchParams(location.search).get("id")||"";
+const n=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e;};
+const piede=()=>{const f=n("footer"),a=n("a","Mythrender"),p=n("a","Privacy");a.href="/";p.href="/privacy-policy/";f.append(a,p);return f;};
+const vuoto=t=>{m.replaceChildren(n("h1","Niente da mostrare"),n("p",t),piede());};
+if(!/^[0-9a-f-]{36}$/.test(id))return vuoto("Il link è incompleto.");
+try{const K="sb_publishable_X2CpVGgtcBJeMwr74h1jzA_RUamz1hE";
+const r=await fetch("https://kvllupuinykufjxgtgsw.supabase.co/rest/v1/rpc/forge_preview",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json"},body:JSON.stringify({p_id:id})});
+if(!r.ok)throw 0;const x=(await r.json())[0];if(!x)return vuoto("La creazione non esiste più o è stata ritirata.");
+const tipi={item:"Oggetto",monster:"Mostro",spell:"Incantesimo",feat:"Talento",subclass:"Sottoclasse",class:"Classe"};
+m.replaceChildren();
+if(/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+\/=]+$/.test(x.img||"")){const i=n("img");i.src=x.img;i.alt=x.name;i.width=256;m.append(i);}
+m.append(n("h1",x.name),n("div",(tipi[x.kind]||"Creazione")+" di @"+(x.nickname||"anonimo"),"m"));
+if(x.based_on)m.append(n("div","Basato su una creazione di "+x.based_on,"m"));
+if(x.descrizione)m.append(n("p",x.descrizione,"d"));
+const a=n("a","Apri in Mythrender","b");a.href="/app/?forgia="+id;m.append(a,piede());document.title=x.name+", dalla Forgia di Mythrender";
+}catch(e){vuoto("Non riesco a caricarla. Controlla la rete e riprova.");}})();
+</script></body></html>
