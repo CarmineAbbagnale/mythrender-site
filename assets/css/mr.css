@@ -120,3 +120,4 @@ body.mr.ab .ms.alt{background:#140b0e}.mr.ab .ms.top{background:radial-gradient(
 .mr main ol.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:100%;overflow:visible}.mr main ol.toc a{white-space:nowrap}
 @media(min-width:1101px){.mduo{grid-template-columns:minmax(0,1fr) 340px!important;max-width:1280px;margin-inline:auto;width:min(1280px,94vw);margin-left:50%;transform:translateX(-50%);gap:40px}}
 .free a.mbtn-p{color:#15120c!important}
+@media(min-width:1101px){.hero-t{width:calc(max(24px,(100vw - 1196px)/2) + 680px)!important}}
