@@ -8,7 +8,6 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Windows e macOS (app scaricabile), Android (APK)
 - iPhone, iPad e ogni browser (web app installabile)
 - Costo: 0 euro, nessuna pubblicità, nessun acquisto in-app
-- Pathfinder 2e è in lavorazione: oggi è disponibile solo D&D 5e
 
 ## Pagine principali
 - [Home](https://mythrender.it/): video panoramica, novità della 1.183 e Community
