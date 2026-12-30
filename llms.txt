@@ -1,6 +1,6 @@
 # Mythrender
 
-> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 1.282 creature illustrate, compendio con 417 incantesimi, 118 talenti, 434 oggetti e 449 tesori, dadi, tavolo tattico 2.5D, campagne multiplayer, una Community con reel, storie e chat, e un minigioco di dungeon con la città di Hollowmark. Le funzioni di base si usano offline e senza account.
+> Mythrender (già RollOne) è un'app gratuita, in italiano e senza pubblicità per giocare a Dungeons & Dragons 5e: scheda personaggio che si calcola da sola, bestiario con 1.282 creature illustrate, compendio con 417 incantesimi, 117 talenti, 434 oggetti e 449 tesori, dadi, tavolo tattico 2.5D, campagne multiplayer, una Community con reel, storie e chat, e un minigioco di dungeon con la città di Hollowmark. Le funzioni di base si usano offline e senza account.
 
 Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Contatto: twitabomb@gmail.com. Le regole si basano sulla SRD 5.2.1 (Creative Commons Attribution 4.0); il materiale homebrew è segnalato come tale.
 
@@ -10,8 +10,8 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Costo: 0 euro, nessuna pubblicità, nessun acquisto in-app
 
 ## Pagine principali
-- [Home](https://mythrender.it/): video panoramica, novità della 1.183 e Community
-- [Come funziona](https://mythrender.it/come-funziona/): nove video brevi con trascrizione, in versione PC e telefono
+- [Home](https://mythrender.it/): video panoramica, novità e Community
+- [Come funziona](https://mythrender.it/come-funziona/): cinque video brevi con trascrizione, in versione PC e telefono
 - [Hollowmark](https://mythrender.it/il-richiamo-dell-abisso/): la città del minigioco e il mondo condiviso, con regole e numeri
 - [Scarica l'app](https://mythrender.it/la-mia-app/): download e istruzioni di installazione
 - [Scheda personaggio D&D 5e](https://mythrender.it/scheda-personaggio-dnd/): cosa calcola la scheda, creazione guidata, PDF
@@ -21,6 +21,8 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, tavolo 2.5D, generatori
 - [Community](https://mythrender.it/social/): post, reel fino a 60 secondi, storie di 24 ore, chat con vocali e file, inviti ai tavoli, annunci «Cerco giocatori»
 - [Domande frequenti](https://mythrender.it/faq/): gratuità, account, offline, dati, aggiornamenti
+- [Il drago assistente](https://mythrender.it/funzioni/drago.html): Il drago di Mythrender spiega le funzioni dell’app e le regole della SRD 5.2.1, con la fonte indicata. Niente IA generativa.
+- [Leggibilità e accessibilità](https://mythrender.it/funzioni/accessibilita.html): Mythrender permette di ingrandire testo e comandi, attivare l’alto contrasto e far leggere i tiri di dado allo screen reader.
 - [Chi sono](https://mythrender.it/chi-sono/): chi ha creato l'app
 - [Privacy Policy](https://mythrender.it/privacy-policy/)
 
@@ -30,6 +32,6 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Penale di 1,5 volte il prezzo se si rinuncia; bottega chiusa 8 ore reali alla morte del gestore
 - I personaggi seguono regole scritte, non un'intelligenza artificiale generativa
 
-## Numeri verificati (versione 1.183.0, 26/12/2026)
+## Numeri verificati (versione 1.226.0, 30/12/2026)
 - 1.282 creature nel bestiario, tutte illustrate
-- 417 incantesimi, 118 talenti, 434 oggetti, 449 tesori, 37 classi, 60 specie, 12 dungeon
+- 417 incantesimi, 117 talenti, 434 oggetti, 449 tesori, 37 classi, 60 specie, 12 dungeon
