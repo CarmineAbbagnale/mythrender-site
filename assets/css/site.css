@@ -220,3 +220,5 @@ h1,h2{text-wrap:balance}.ft small{margin-left:auto;margin-right:auto}
  .vid{max-width:430px}.vid-play{aspect-ratio:720/986}.vid-play picture{height:91.3%}.vid-t{height:8.7%;padding:0 14px}
  .sch,.sch.tre{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.sch .fr{border-radius:16px}.sch.una{grid-template-columns:minmax(0,280px)}.sch figcaption{font-size:.86rem}
  .pil picture img{aspect-ratio:4/3}}
+/* copertine illustrate dei video: sempre 16:9 con il titolo sotto, anche su telefono */
+.vid-play.cop{aspect-ratio:auto}.vid-play.cop picture{height:auto;aspect-ratio:16/9}.vid-play.cop picture img{object-position:center}.vid-play.cop .vid-t{position:static;height:auto;min-height:44px;padding-block:8px}.vid-play.cop .vid-ic{top:calc(50% - 22px)}
