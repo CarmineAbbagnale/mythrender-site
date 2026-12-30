@@ -1,6 +1,6 @@
 # Mythrender: sito ufficiale
 
-Pagine del sito di Mythrender, l'app companion per D&D 5a edizione e Pathfinder 2a edizione.
+Pagine del sito di Mythrender, l'app companion per D&D 5a edizione.
 
 - Home: https://carmineabbagnale.github.io/mythrender-site/
 - Scarica l'app: https://carmineabbagnale.github.io/mythrender-site/la-mia-app/
