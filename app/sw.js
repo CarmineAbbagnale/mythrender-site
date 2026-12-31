@@ -6,7 +6,7 @@
 // di qui e non vengono mai salvati: niente dati di account o di campagna nella cache del dispositivo.
 // L'attivazione elimina solo le vecchie cache "mythrender-shell-*": le cache "mr-*" (risorse e pacchetto
 // tattico) non si toccano mai.
-const CACHE_NAME = 'mythrender-shell-v4';
+const CACHE_NAME = 'mythrender-shell-v5';
 const APP_SHELL = ['./', './manifest.json', './icon-192.png', './icon-512.png'];
 const RES_CACHE = 'mr-res-files-v1';
 const RES_PREFIXES = ['https://raw.githubusercontent.com/CarmineAbbagnale/rollone-desktop/main/assets/']; // stesse basi autorizzate del gestore risorse dell'app
