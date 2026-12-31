@@ -31,6 +31,7 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   if (RES_PREFIXES.some((p) => req.url.indexOf(p) === 0)) {
     if (req.headers.has('range')) return; // audio e video con Range: sempre dalla rete
+    if (req.cache === 'no-store') return; // il gestore risorse scarica un file aggiornato: mai la copia vecchia
     event.respondWith(
       caches.open(RES_CACHE)
         .then((c) => c.match(req.url, { ignoreSearch: true }))
