@@ -47,7 +47,7 @@
       var p=r[0]; setTitle(name(p)); m.textContent="";
       var c=e("div","vcard"), h=e("div","pad vrow");h.append(avatar(p),(function(){var d=e("div");var a=e("a",null,name(p));a.href="?u="+encodeURIComponent(p.nickname||"");a.style.cssText="color:var(--text);font-weight:600;text-decoration:none";d.append(a,e("div","muted",new Date(p.created_at).toLocaleDateString("it-IT",{day:"numeric",month:"long",year:"numeric"})));return d;})());
       c.append(h);
-      var s=e("div","strip");(p.images||[]).forEach(function(x){var i=e("img");i.src=img(x);i.alt="Foto di "+name(p);i.loading="lazy";s.append(i);});c.append(s);
+      var s=e("div","strip");(p.images||[]).forEach(function(x){var i=e("img");i.src=img(x);i.alt="Foto di "+name(p);i.loading="lazy";s.append(i);});if((p.images||[]).length)c.append(s);
       var b=e("div","pad");b.append(e("div","muted",(p.like_count||0)+" «mi piace»"));if(p.caption)b.append(e("p",null,p.caption));c.append(b);
       m.append(c,cta());
     }).catch(function(){fail("Non riesco a caricare il post in questo momento.");});
