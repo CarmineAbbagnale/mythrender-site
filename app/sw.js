@@ -71,6 +71,8 @@ self.addEventListener('notificationclick', (event) => {
   event.notification.close();
   event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
     const w = list.find((c) => c.url.indexOf('/app/') >= 0);
-    return w ? w.focus() : self.clients.openWindow('/app/');
+    const cat = encodeURIComponent(event.notification.tag || '');
+    if (w) { w.postMessage({ mrPush: event.notification.tag }); return w.focus(); }
+    return self.clients.openWindow('/app/?n=' + cat);
   }));
 });
