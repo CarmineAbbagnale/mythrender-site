@@ -57,3 +57,19 @@ self.addEventListener('fetch', (event) => {
       )
   );
 });
+
+// Notifiche push (1.234.0): testo generico inviato dal server, nessun dato personale.
+self.addEventListener('push', (event) => {
+  let d = {};
+  try { d = event.data ? event.data.json() : {}; } catch (e) {}
+  event.waitUntil(self.registration.showNotification(d.title || 'Mythrender', {
+    body: d.body || 'Hai una nuova attività', icon: './icon-192.png', tag: d.category || 'mythrender'
+  }));
+});
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+    const w = list.find((c) => c.url.indexOf('/app/') >= 0);
+    return w ? w.focus() : self.clients.openWindow('/app/');
+  }));
+});
