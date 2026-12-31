@@ -32,6 +32,6 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - Penale di 1,5 volte il prezzo se si rinuncia; bottega chiusa 8 ore reali alla morte del gestore
 - I personaggi seguono regole scritte, non un'intelligenza artificiale generativa
 
-## Numeri verificati (versione 1.226.0, 30/12/2026)
+## Dati storici: numeri verificati sulla versione 1.226.0 il 30/12/2026
 - 1.282 creature nel bestiario, tutte illustrate
 - 417 incantesimi, 117 talenti, 434 oggetti, 449 tesori, 37 classi, 60 specie, 12 dungeon
