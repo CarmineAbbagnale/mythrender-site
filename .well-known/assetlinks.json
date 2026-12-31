@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.solocaffe.rollone",
+      "sha256_cert_fingerprints": [
+        "9C:A2:48:6B:E4:C3:03:40:37:23:FA:F7:43:AF:3B:9A:2D:33:3B:34:64:26:F8:E2:E9:2E:37:7C:00:EE:AA:84"
+      ]
+    }
+  }
+]
