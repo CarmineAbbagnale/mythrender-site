@@ -21,7 +21,7 @@ Autore: Carmine, progetto indipendente, non affiliato a Wizards of the Coast. Co
 - [Strumenti per il Dungeon Master](https://mythrender.it/strumenti-master-dnd/): scontri, tavolo 2.5D, generatori
 - [Community](https://mythrender.it/social/): post, reel fino a 60 secondi, storie di 24 ore, chat con vocali e file, inviti ai tavoli, annunci «Cerco giocatori»
 - [Domande frequenti](https://mythrender.it/faq/): gratuità, account, offline, dati, aggiornamenti
-- [Il drago assistente](https://mythrender.it/funzioni/drago.html): Il drago di Mythrender spiega le funzioni dell’app e le regole della SRD 5.2.1, con la fonte indicata. Niente IA generativa.
+- [Il drago assistente](https://mythrender.it/funzioni/drago.html): Il drago spiega le funzioni dell’app e le regole della SRD 5.2.1 con la fonte, e analizza la scheda del personaggio. La risposta con IA generativa è facoltativa.
 - [Leggibilità e accessibilità](https://mythrender.it/funzioni/accessibilita.html): Mythrender permette di ingrandire testo e comandi, attivare l’alto contrasto e far leggere i tiri di dado allo screen reader.
 - [Chi sono](https://mythrender.it/chi-sono/): chi ha creato l'app
 - [Privacy Policy](https://mythrender.it/privacy-policy/)
