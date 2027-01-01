@@ -64,15 +64,17 @@ self.addEventListener('push', (event) => {
   let d = {};
   try { d = event.data ? event.data.json() : {}; } catch (e) {}
   event.waitUntil(self.registration.showNotification(d.title || 'Mythrender', {
-    body: d.body || 'Hai una nuova attività', icon: './icon-192.png', tag: d.category || 'mythrender'
+    body: d.body || 'Hai una nuova attività', icon: './icon-192.png', tag: (d.category || 'mythrender') + ':' + (d.id || ''), data: d
   }));
 });
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
+  const d = event.notification.data || {};
+  const info = { category: d.category || '', to: d.to || '', id: d.id || '', part: d.part || '', kind: d.kind || '' };
   event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
     const w = list.find((c) => c.url.indexOf('/app/') >= 0);
-    const cat = encodeURIComponent(event.notification.tag || '');
-    if (w) { w.postMessage({ mrPush: event.notification.tag }); return w.focus(); }
-    return self.clients.openWindow('/app/?n=' + cat);
+    if (w) { w.postMessage({ mrPush: info }); return w.focus(); }
+    const q = new URLSearchParams({ n: info.category, to: info.to, id: info.id, part: info.part, kind: info.kind });
+    return self.clients.openWindow('/app/?' + q.toString());
   }));
 });
